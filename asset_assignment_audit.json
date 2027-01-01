@@ -1,0 +1,14 @@
+{
+  "catalog_items": 190,
+  "uploaded_photo_files_in_input": 190,
+  "uploaded_photos_assigned_once": 190,
+  "uploaded_photos_left_unassigned": [],
+  "items_with_uploaded_photos": 190,
+  "items_with_unique_placeholders": 0,
+  "unique_image_paths_assigned": 190,
+  "duplicate_image_paths": {},
+  "note": "190 张检索图库照片已接入 assets/equipment/photos，每个条目一张，路径唯一；原占位图保留未引用。",
+  "ui_language": "简体中文（统一）",
+  "asset_filename_matching": "支持中文文件名直接匹配，并内置中英文设备关键词别名匹配；匹配时不重复分配同一图片。",
+  "bilingual_alias_equipment_types": 39
+}

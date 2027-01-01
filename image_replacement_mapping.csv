@@ -1,0 +1,191 @@
+﻿序号,设备,原图片路径,新图片路径
+1,离心泵,assets/equipment/pumps/centrifugalPump.jpg,assets/equipment/photos/001_离心泵_centrifugal_pump.jpg
+2,轴流泵,assets/equipment/placeholders/002_轴流泵.png,assets/equipment/photos/002_轴流泵_axial_flow_pump.jpg
+3,齿轮泵,assets/equipment/pumps/multistagePump.jpg,assets/equipment/photos/003_齿轮泵_gear_pump.jpg
+4,螺杆泵,assets/equipment/placeholders/004_螺杆泵.png,assets/equipment/photos/004_螺杆泵_screw_pump.jpg
+5,隔膜泵,assets/equipment/pumps/diaphragmPump.png,assets/equipment/photos/005_隔膜泵_diaphragm_pump.jpg
+6,计量泵,assets/equipment/placeholders/006_计量泵.png,assets/equipment/photos/006_计量泵_metering_pump.jpg
+7,屏蔽泵 / 磁力泵,assets/equipment/placeholders/007_屏蔽泵_磁力泵.png,assets/equipment/photos/007_屏蔽泵_磁力泵_canned_motor_pump.jpg
+8,液下泵,assets/equipment/placeholders/008_液下泵.png,assets/equipment/photos/008_液下泵_vertical_sump_pump.jpg
+9,杂质泵 / 浆料泵,assets/equipment/placeholders/009_杂质泵_浆料泵.png,assets/equipment/photos/009_杂质泵_浆料泵_slurry_pump.jpg
+10,往复压缩机,assets/equipment/compressors/compressor.jpg,assets/equipment/photos/010_往复压缩机_reciprocating_compressor.jpg
+11,离心压缩机,assets/equipment/placeholders/011_离心压缩机.png,assets/equipment/photos/011_离心压缩机_centrifugal_compressor.jpg
+12,螺杆压缩机,assets/equipment/compressors/compressorFamily.jpg,assets/equipment/photos/012_螺杆压缩机_screw_compressor.jpg
+13,罗茨鼓风机,assets/equipment/placeholders/013_罗茨鼓风机.png,assets/equipment/photos/013_罗茨鼓风机_roots_blower.jpg
+14,轴流 / 离心风机,assets/equipment/compressors/industrialFan.jpg,assets/equipment/photos/014_轴流_离心风机_axial_fan.jpg
+15,水环真空泵,assets/equipment/placeholders/015_水环真空泵.png,assets/equipment/photos/015_水环真空泵_liquid_ring_vacuum_pump.jpg
+16,旋片真空泵,assets/equipment/placeholders/016_旋片真空泵.png,assets/equipment/photos/016_旋片真空泵_rotary_vane_vacuum_pump.jpg
+17,储罐 / 原料罐,assets/equipment/tanks/storageTanks.png,assets/equipment/photos/017_储罐_原料罐_storage_tank.jpg
+18,球罐 / 压力容器,assets/equipment/tanks/pressureVessel.png,assets/equipment/photos/018_球罐_压力容器_spherical_tank.jpg
+19,料仓 / 筒仓,assets/equipment/placeholders/019_料仓_筒仓.png,assets/equipment/photos/019_料仓_筒仓_hopper.jpg
+20,管道与阀组,assets/equipment/placeholders/020_管道与阀组.png,assets/equipment/photos/020_管道与阀组_piping_manifold.jpg
+21,阀门组,assets/equipment/placeholders/021_阀门组.png,assets/equipment/photos/021_阀门组_valve_manifold.jpg
+22,安全阀 / 爆破片,assets/equipment/placeholders/022_安全阀_爆破片.png,assets/equipment/photos/022_安全阀_爆破片_safety_relief_valve.jpg
+23,搅拌釜,assets/equipment/placeholders/023_搅拌釜.png,assets/equipment/photos/023_搅拌釜_agitated_vessel.jpg
+24,推进式搅拌器,assets/equipment/mixers/agitator.jpg,assets/equipment/photos/024_推进式搅拌器_propeller_agitator.jpg
+25,涡轮式搅拌器,assets/equipment/placeholders/025_涡轮式搅拌器.png,assets/equipment/photos/025_涡轮式搅拌器_turbine_agitator.jpg
+26,锚式 / 框式搅拌器,assets/equipment/placeholders/026_锚式_框式搅拌器.png,assets/equipment/photos/026_锚式_框式搅拌器_anchor_agitator.jpg
+27,螺带搅拌器,assets/equipment/placeholders/027_螺带搅拌器.png,assets/equipment/photos/027_螺带搅拌器_helical_ribbon_agitator.jpg
+28,静态混合器,assets/equipment/placeholders/028_静态混合器.png,assets/equipment/photos/028_静态混合器_static_mixer.jpg
+29,捏合机,assets/equipment/mixers/mixer.jpg,assets/equipment/photos/029_捏合机_kneader.jpg
+30,胶体磨 / 均质机,assets/equipment/placeholders/030_胶体磨_均质机.png,assets/equipment/photos/030_胶体磨_均质机_colloid_mill.jpg
+31,反应器（CSTR）,assets/equipment/reactors/reactor.jpg,assets/equipment/photos/031_反应器_CSTR_CSTR.jpg
+32,管式反应器,assets/equipment/placeholders/032_管式反应器.png,assets/equipment/photos/032_管式反应器_tubular_reactor.jpg
+33,固定床反应器,assets/equipment/placeholders/033_固定床反应器.png,assets/equipment/photos/033_固定床反应器_fixed_bed_reactor.jpg
+34,流化床反应器,assets/equipment/placeholders/034_流化床反应器.png,assets/equipment/photos/034_流化床反应器_fluidized_bed_reactor.jpg
+35,板框压滤机,assets/equipment/filters/filterPress.jpg,assets/equipment/photos/035_板框压滤机_plate_and_frame_filter_press.jpg
+36,厢式压滤机,assets/equipment/placeholders/036_厢式压滤机.png,assets/equipment/photos/036_厢式压滤机_chamber_filter_press.jpg
+37,叶滤机,assets/equipment/placeholders/037_叶滤机.png,assets/equipment/photos/037_叶滤机_leaf_filter.jpg
+38,转筒真空过滤机,assets/equipment/placeholders/038_转筒真空过滤机.png,assets/equipment/photos/038_转筒真空过滤机_rotary_vacuum_drum_filter.jpg
+39,离心过滤机,assets/equipment/centrifuges/centrifuge.png,assets/equipment/photos/039_离心过滤机_peeler_centrifuge.jpg
+40,沉降式离心机,assets/equipment/placeholders/040_沉降式离心机.png,assets/equipment/photos/040_沉降式离心机_decanter_centrifuge.jpg
+41,增稠器 / 沉降槽,assets/equipment/placeholders/041_增稠器_沉降槽.png,assets/equipment/photos/041_增稠器_沉降槽_thickener.jpg
+42,旋液分离器,assets/equipment/placeholders/042_旋液分离器.png,assets/equipment/photos/042_旋液分离器_hydrocyclone.jpg
+43,袋式过滤器,assets/equipment/filters/filter.jpg,assets/equipment/photos/043_袋式过滤器_bag_filter_housing.jpg
+44,滤芯 / 膜过滤器,assets/equipment/filters/filterHousing.jpg,assets/equipment/photos/044_滤芯_膜过滤器_cartridge_filter.jpg
+45,压滤洗涤单元,assets/equipment/placeholders/045_压滤洗涤单元.png,assets/equipment/photos/045_压滤洗涤单元_filter_cake_washing.jpg
+46,降尘室,assets/equipment/placeholders/046_降尘室.png,assets/equipment/photos/046_降尘室_settling_chamber.jpg
+47,旋风分离器,assets/equipment/towers/cyclone.png,assets/equipment/photos/047_旋风分离器_cyclone_separator.jpg
+48,袋式除尘器,assets/equipment/placeholders/048_袋式除尘器.png,assets/equipment/photos/048_袋式除尘器_baghouse.jpg
+49,电除尘器,assets/equipment/placeholders/049_电除尘器.png,assets/equipment/photos/049_电除尘器_electrostatic_precipitator.jpg
+50,湿式洗涤塔,assets/equipment/placeholders/050_湿式洗涤塔.png,assets/equipment/photos/050_湿式洗涤塔_wet_scrubber.jpg
+51,板式塔,assets/equipment/towers/tower.jpg,assets/equipment/photos/051_板式塔_plate_column.jpg
+52,填料塔,assets/equipment/placeholders/052_填料塔.png,assets/equipment/photos/052_填料塔_packed_column.jpg
+53,泡罩塔板,assets/equipment/placeholders/053_泡罩塔板.png,assets/equipment/photos/053_泡罩塔板_bubble_cap_tray.jpg
+54,筛板塔板,assets/equipment/placeholders/054_筛板塔板.png,assets/equipment/photos/054_筛板塔板_sieve_tray.jpg
+55,浮阀塔板,assets/equipment/placeholders/055_浮阀塔板.png,assets/equipment/photos/055_浮阀塔板_valve_tray.jpg
+56,填料支承 / 液体分布器,assets/equipment/placeholders/056_填料支承_液体分布器.png,assets/equipment/photos/056_填料支承_液体分布器_packing_support.jpg
+57,混合澄清槽,assets/equipment/placeholders/057_混合澄清槽.png,assets/equipment/photos/057_混合澄清槽_mixer_settler.jpg
+58,转盘萃取塔,assets/equipment/placeholders/058_转盘萃取塔.png,assets/equipment/photos/058_转盘萃取塔_rotating_disc_contactor.jpg
+59,离心萃取机,assets/equipment/placeholders/059_离心萃取机.png,assets/equipment/photos/059_离心萃取机_centrifugal_extractor.jpg
+60,冷却结晶器,assets/equipment/placeholders/060_冷却结晶器.png,assets/equipment/photos/060_冷却结晶器_cooling_crystallizer.jpg
+61,蒸发结晶器,assets/equipment/placeholders/061_蒸发结晶器.png,assets/equipment/photos/061_蒸发结晶器_evaporative_crystallizer.jpg
+62,DTB / Oslo 结晶器,assets/equipment/placeholders/062_DTB_Oslo_结晶器.png,assets/equipment/photos/062_DTB_Oslo_结晶器_DTB.jpg
+63,固定床吸附器,assets/equipment/placeholders/063_固定床吸附器.png,assets/equipment/photos/063_固定床吸附器_fixed_bed_adsorber.jpg
+64,膜分离组件 MF/UF/NF/RO,assets/equipment/placeholders/064_膜分离组件_MF_UF_NF_RO.png,assets/equipment/photos/064_膜分离组件_MF_UF_NF_RO_膜分离组件_MF.jpg
+65,电渗析器,assets/equipment/placeholders/065_电渗析器.png,assets/equipment/photos/065_电渗析器_electrodialysis_stack.jpg
+66,管壳式换热器,assets/equipment/heat-exchangers/heatExchanger.jpg,assets/equipment/photos/066_管壳式换热器_shell_and_tube_heat_exchanger.jpg
+67,板式换热器,assets/equipment/placeholders/067_板式换热器.png,assets/equipment/photos/067_板式换热器_plate_heat_exchanger.jpg
+68,套管式换热器,assets/equipment/placeholders/068_套管式换热器.png,assets/equipment/photos/068_套管式换热器_double_pipe_heat_exchanger.jpg
+69,螺旋板式换热器,assets/equipment/placeholders/069_螺旋板式换热器.png,assets/equipment/photos/069_螺旋板式换热器_spiral_plate_heat_exchanger.jpg
+70,翅片管空冷器,assets/equipment/placeholders/070_翅片管空冷器.png,assets/equipment/photos/070_翅片管空冷器_air_cooled_heat_exchanger.jpg
+71,夹套釜,assets/equipment/placeholders/071_夹套釜.png,assets/equipment/photos/071_夹套釜_jacketed_vessel.jpg
+72,冷凝器,assets/equipment/placeholders/072_冷凝器.png,assets/equipment/photos/072_冷凝器_condenser.jpg
+73,再沸器,assets/equipment/placeholders/073_再沸器.png,assets/equipment/photos/073_再沸器_reboiler.jpg
+74,中央循环管蒸发器,assets/equipment/heat-exchangers/evaporator.jpg,assets/equipment/photos/074_中央循环管蒸发器_calandria_evaporator.jpg
+75,升膜 / 降膜蒸发器,assets/equipment/placeholders/075_升膜_降膜蒸发器.png,assets/equipment/photos/075_升膜_降膜蒸发器_rising_film_evaporator.jpg
+76,强制循环蒸发器,assets/equipment/placeholders/076_强制循环蒸发器.png,assets/equipment/photos/076_强制循环蒸发器_forced_circulation_evaporator.jpg
+77,刮板薄膜蒸发器,assets/equipment/placeholders/077_刮板薄膜蒸发器.png,assets/equipment/photos/077_刮板薄膜蒸发器_wiped_film_evaporator.jpg
+78,厢式干燥器,assets/equipment/placeholders/078_厢式干燥器.png,assets/equipment/photos/078_厢式干燥器_tray_dryer.jpg
+79,带式干燥器,assets/equipment/dryers/beltDryer.jpg,assets/equipment/photos/079_带式干燥器_belt_dryer.jpg
+80,回转窑 / 转筒干燥器,assets/equipment/dryers/dryer.png,assets/equipment/photos/080_回转窑_转筒干燥器_rotary_kiln.jpg
+81,气流干燥器,assets/equipment/placeholders/081_气流干燥器.png,assets/equipment/photos/081_气流干燥器_flash_dryer.jpg
+82,喷雾干燥塔,assets/equipment/placeholders/082_喷雾干燥塔.png,assets/equipment/photos/082_喷雾干燥塔_spray_dryer.jpg
+83,流化床干燥器,assets/equipment/placeholders/083_流化床干燥器.png,assets/equipment/photos/083_流化床干燥器_fluid_bed_dryer.jpg
+84,真空 / 冷冻干燥机,assets/equipment/placeholders/084_真空_冷冻干燥机.png,assets/equipment/photos/084_真空_冷冻干燥机_vacuum_dryer.jpg
+85,颚式破碎机,assets/equipment/solids/crusher.jpg,assets/equipment/photos/085_颚式破碎机_jaw_crusher.jpg
+86,锤式破碎机,assets/equipment/placeholders/086_锤式破碎机.png,assets/equipment/photos/086_锤式破碎机_hammer_mill.jpg
+87,辊式破碎机,assets/equipment/placeholders/087_辊式破碎机.png,assets/equipment/photos/087_辊式破碎机_roll_crusher.jpg
+88,球磨机,assets/equipment/placeholders/088_球磨机.png,assets/equipment/photos/088_球磨机_ball_mill.jpg
+89,气流磨,assets/equipment/placeholders/089_气流磨.png,assets/equipment/photos/089_气流磨_jet_mill.jpg
+90,振动筛,assets/equipment/solids/conveyorLine.jpg,assets/equipment/photos/090_振动筛_vibrating_screen.jpg
+91,带式输送机,assets/equipment/solids/conveyor.jpg,assets/equipment/photos/091_带式输送机_belt_conveyor.jpg
+92,螺旋输送机,assets/equipment/solids/screwConveyor.jpg,assets/equipment/photos/092_螺旋输送机_screw_conveyor.jpg
+93,斗式提升机,assets/equipment/placeholders/093_斗式提升机.png,assets/equipment/photos/093_斗式提升机_bucket_elevator.jpg
+94,气力输送系统,assets/equipment/placeholders/094_气力输送系统.png,assets/equipment/photos/094_气力输送系统_pneumatic_conveying_system.jpg
+95,V型 / 双锥混合机,assets/equipment/placeholders/095_V型_双锥混合机.png,assets/equipment/photos/095_V型_双锥混合机_V型.jpg
+96,犁刀混合机,assets/equipment/placeholders/096_犁刀混合机.png,assets/equipment/photos/096_犁刀混合机_ploughshare_mixer.jpg
+97,压片 / 辊压造粒机,assets/equipment/solids/granulator.jpg,assets/equipment/photos/097_压片_辊压造粒机_roller_compactor.jpg
+98,挤出造粒机,assets/equipment/placeholders/098_挤出造粒机.png,assets/equipment/photos/098_挤出造粒机_extrusion_granulator.jpg
+99,回转窑 / 焙烧炉,assets/equipment/solids/furnace.jpg,assets/equipment/photos/099_回转窑_焙烧炉_rotary_kiln.jpg
+100,感应炉 / 电弧炉,assets/equipment/placeholders/100_感应炉_电弧炉.png,assets/equipment/photos/100_感应炉_电弧炉_induction_furnace.jpg
+101,孔板流量计,assets/equipment/instruments/instrument.jpg,assets/equipment/photos/101_孔板流量计_orifice_plate_flow_meter.jpg
+102,文丘里流量计,assets/equipment/placeholders/102_文丘里流量计.png,assets/equipment/photos/102_文丘里流量计_Venturi_flow_meter.jpg
+103,转子流量计,assets/equipment/placeholders/103_转子流量计.png,assets/equipment/photos/103_转子流量计_rotameter.jpg
+104,电磁流量计,assets/equipment/placeholders/104_电磁流量计.png,assets/equipment/photos/104_电磁流量计_magnetic_flow_meter.jpg
+105,科里奥利质量流量计,assets/equipment/placeholders/105_科里奥利质量流量计.png,assets/equipment/photos/105_科里奥利质量流量计_Coriolis_mass_flow_meter.jpg
+106,涡街 / 涡轮流量计,assets/equipment/placeholders/106_涡街_涡轮流量计.png,assets/equipment/photos/106_涡街_涡轮流量计_vortex_flow_meter.jpg
+107,压力表 / 压差变送器,assets/equipment/instruments/pressureGauge.jpg,assets/equipment/photos/107_压力表_压差变送器_pressure_gauge.jpg
+108,热电偶 / Pt100,assets/equipment/instruments/transmitter.jpg,assets/equipment/photos/108_热电偶_Pt100_Pt100.jpg
+109,雷达 / 差压液位计,assets/equipment/placeholders/109_雷达_差压液位计.png,assets/equipment/photos/109_雷达_差压液位计_radar_level_transmitter.jpg
+110,pH / 电导率分析仪,assets/equipment/instruments/analyzer.jpg,assets/equipment/photos/110_pH_电导率分析仪_pH.jpg
+111,气体分析仪,assets/equipment/placeholders/111_气体分析仪.png,assets/equipment/photos/111_气体分析仪_gas_analyzer.jpg
+112,粒度分析仪,assets/equipment/placeholders/112_粒度分析仪.png,assets/equipment/photos/112_粒度分析仪_particle_size_analyzer.jpg
+113,PLC / DCS 控制柜,assets/equipment/instruments/controlPanel.jpg,assets/equipment/photos/113_PLC_DCS_控制柜_PLC.jpg
+114,电机 / 变频器,assets/equipment/placeholders/114_电机_变频器.png,assets/equipment/photos/114_电机_变频器_electric_motor.jpg
+115,钢结构厂房,assets/equipment/buildings/building.jpg,assets/equipment/photos/115_钢结构厂房_steel_structure_building.jpg
+116,设备平台 / 钢梯,assets/equipment/placeholders/116_设备平台_钢梯.png,assets/equipment/photos/116_设备平台_钢梯_equipment_platform.jpg
+117,管廊 / 管架,assets/equipment/utilities/plant.jpg,assets/equipment/photos/117_管廊_管架_pipe_rack.jpg
+118,混凝土基础,assets/equipment/placeholders/118_混凝土基础.png,assets/equipment/photos/118_混凝土基础_concrete_foundation.jpg
+119,控制室,assets/equipment/placeholders/119_控制室.png,assets/equipment/photos/119_控制室_control_room.jpg
+120,仓库 / 原料库,assets/equipment/placeholders/120_仓库_原料库.png,assets/equipment/photos/120_仓库_原料库_warehouse.jpg
+121,装卸区 / 罐区围堰,assets/equipment/placeholders/121_装卸区_罐区围堰.png,assets/equipment/photos/121_装卸区_罐区围堰_loading_area.jpg
+122,冷却塔,assets/equipment/placeholders/122_冷却塔.png,assets/equipment/photos/122_冷却塔_cooling_tower.jpg
+123,锅炉 / 蒸汽站,assets/equipment/utilities/boiler.jpg,assets/equipment/photos/123_锅炉_蒸汽站_boiler.jpg
+124,空压站,assets/equipment/utilities/coolingPlant.jpg,assets/equipment/photos/124_空压站_compressed_air_station.jpg
+125,制氮 / 氮封站,assets/equipment/placeholders/125_制氮_氮封站.png,assets/equipment/photos/125_制氮_氮封站_nitrogen_generation_plant.jpg
+126,污水处理站,assets/equipment/placeholders/126_污水处理站.png,assets/equipment/photos/126_污水处理站_wastewater_treatment_plant.jpg
+127,火炬 / 尾气处理,assets/equipment/placeholders/127_火炬_尾气处理.png,assets/equipment/photos/127_火炬_尾气处理_flare_stack.jpg
+128,消防水池 / 泵站,assets/equipment/placeholders/128_消防水池_泵站.png,assets/equipment/photos/128_消防水池_泵站_fire_water_tank.jpg
+129,变电站 / 配电柜,assets/equipment/placeholders/129_变电站_配电柜.png,assets/equipment/photos/129_变电站_配电柜_substation.jpg
+130,水（工艺水）,assets/equipment/placeholders/130_水_工艺水.png,assets/equipment/photos/130_水_工艺水_water.jpg
+131,海水 / 盐水,assets/equipment/placeholders/131_海水_盐水.png,assets/equipment/photos/131_海水_盐水_seawater.jpg
+132,石灰石,assets/equipment/placeholders/132_石灰石.png,assets/equipment/photos/132_石灰石_limestone.jpg
+133,白云石,assets/equipment/placeholders/133_白云石.png,assets/equipment/photos/133_白云石_dolomite.jpg
+134,石英砂,assets/equipment/placeholders/134_石英砂.png,assets/equipment/photos/134_石英砂_quartz_sand.jpg
+135,黏土 / 高岭土,assets/equipment/placeholders/135_黏土_高岭土.png,assets/equipment/photos/135_黏土_高岭土_clay.jpg
+136,磷矿石,assets/equipment/placeholders/136_磷矿石.png,assets/equipment/photos/136_磷矿石_phosphate_rock.jpg
+137,萤石,assets/equipment/placeholders/137_萤石.png,assets/equipment/photos/137_萤石_fluorite.jpg
+138,铁矿石,assets/equipment/placeholders/138_铁矿石.png,assets/equipment/photos/138_铁矿石_iron_ore.jpg
+139,铜矿石,assets/equipment/placeholders/139_铜矿石.png,assets/equipment/photos/139_铜矿石_copper_ore.jpg
+140,铝土矿,assets/equipment/placeholders/140_铝土矿.png,assets/equipment/photos/140_铝土矿_bauxite.jpg
+141,锂辉石 / 盐湖卤水,assets/equipment/placeholders/141_锂辉石_盐湖卤水.png,assets/equipment/photos/141_锂辉石_盐湖卤水_spodumene.jpg
+142,锰矿 / 铬铁矿,assets/equipment/placeholders/142_锰矿_铬铁矿.png,assets/equipment/photos/142_锰矿_铬铁矿_manganese_ore.jpg
+143,硫铁矿,assets/equipment/placeholders/143_硫铁矿.png,assets/equipment/photos/143_硫铁矿_pyrite.jpg
+144,煤 / 焦炭,assets/equipment/placeholders/144_煤_焦炭.png,assets/equipment/photos/144_煤_焦炭_coal.jpg
+145,原油,assets/equipment/placeholders/145_原油.png,assets/equipment/photos/145_原油_crude_oil.jpg
+146,天然气,assets/equipment/placeholders/146_天然气.png,assets/equipment/photos/146_天然气_natural_gas.jpg
+147,生物质 / 木屑,assets/equipment/placeholders/147_生物质_木屑.png,assets/equipment/photos/147_生物质_木屑_biomass.jpg
+148,硫磺,assets/equipment/placeholders/148_硫磺.png,assets/equipment/photos/148_硫磺_sulfur.jpg
+149,盐矿 / 岩盐,assets/equipment/placeholders/149_盐矿_岩盐.png,assets/equipment/photos/149_盐矿_岩盐_rock_salt.jpg
+150,硫酸,assets/equipment/placeholders/150_硫酸.png,assets/equipment/photos/150_硫酸_sulfuric_acid.jpg
+151,盐酸,assets/equipment/placeholders/151_盐酸.png,assets/equipment/photos/151_盐酸_hydrochloric_acid.jpg
+152,硝酸,assets/equipment/placeholders/152_硝酸.png,assets/equipment/photos/152_硝酸_nitric_acid.jpg
+153,磷酸,assets/equipment/placeholders/153_磷酸.png,assets/equipment/photos/153_磷酸_phosphoric_acid.jpg
+154,氢氧化钠,assets/equipment/placeholders/154_氢氧化钠.png,assets/equipment/photos/154_氢氧化钠_sodium_hydroxide.jpg
+155,氨水 / 液氨,assets/equipment/placeholders/155_氨水_液氨.png,assets/equipment/photos/155_氨水_液氨_ammonia_solution.jpg
+156,纯碱 / 小苏打,assets/equipment/placeholders/156_纯碱_小苏打.png,assets/equipment/photos/156_纯碱_小苏打_soda_ash.jpg
+157,氯化钠,assets/equipment/placeholders/157_氯化钠.png,assets/equipment/photos/157_氯化钠_sodium_chloride.jpg
+158,氯化钙,assets/equipment/placeholders/158_氯化钙.png,assets/equipment/photos/158_氯化钙_calcium_chloride.jpg
+159,氧化钙 / 氢氧化钙,assets/equipment/placeholders/159_氧化钙_氢氧化钙.png,assets/equipment/photos/159_氧化钙_氢氧化钙_quicklime.jpg
+160,氧化铝,assets/equipment/placeholders/160_氧化铝.png,assets/equipment/photos/160_氧化铝_alumina.jpg
+161,二氧化硅 / 硅胶,assets/equipment/placeholders/161_二氧化硅_硅胶.png,assets/equipment/photos/161_二氧化硅_硅胶_silica.jpg
+162,过氧化氢,assets/equipment/placeholders/162_过氧化氢.png,assets/equipment/photos/162_过氧化氢_hydrogen_peroxide.jpg
+163,乙醇,assets/equipment/placeholders/163_乙醇.png,assets/equipment/photos/163_乙醇_ethanol.jpg
+164,甲醇,assets/equipment/placeholders/164_甲醇.png,assets/equipment/photos/164_甲醇_methanol.jpg
+165,丙酮,assets/equipment/placeholders/165_丙酮.png,assets/equipment/photos/165_丙酮_acetone.jpg
+166,乙酸,assets/equipment/placeholders/166_乙酸.png,assets/equipment/photos/166_乙酸_acetic_acid.jpg
+167,乙酸乙酯,assets/equipment/placeholders/167_乙酸乙酯.png,assets/equipment/photos/167_乙酸乙酯_ethyl_acetate.jpg
+168,甲苯 / 二甲苯,assets/equipment/placeholders/168_甲苯_二甲苯.png,assets/equipment/photos/168_甲苯_二甲苯_toluene.jpg
+169,乙烯 / 丙烯,assets/equipment/placeholders/169_乙烯_丙烯.png,assets/equipment/photos/169_乙烯_丙烯_ethylene.jpg
+170,苯乙烯,assets/equipment/placeholders/170_苯乙烯.png,assets/equipment/photos/170_苯乙烯_styrene.jpg
+171,聚乙烯 / 聚丙烯颗粒,assets/equipment/placeholders/171_聚乙烯_聚丙烯颗粒.png,assets/equipment/photos/171_聚乙烯_聚丙烯颗粒_polyethylene_pellets.jpg
+172,尿素,assets/equipment/placeholders/172_尿素.png,assets/equipment/photos/172_尿素_urea.jpg
+173,磷酸一铵 / 磷酸二铵,assets/equipment/placeholders/173_磷酸一铵_磷酸二铵.png,assets/equipment/photos/173_磷酸一铵_磷酸二铵_monoammonium_phosphate.jpg
+174,硝酸铵,assets/equipment/placeholders/174_硝酸铵.png,assets/equipment/photos/174_硝酸铵_ammonium_nitrate.jpg
+175,硫酸铵,assets/equipment/placeholders/175_硫酸铵.png,assets/equipment/photos/175_硫酸铵_ammonium_sulfate.jpg
+176,碳酸锂,assets/equipment/placeholders/176_碳酸锂.png,assets/equipment/photos/176_碳酸锂_lithium_carbonate.jpg
+177,磷酸铁 / 磷酸铁锂,assets/equipment/placeholders/177_磷酸铁_磷酸铁锂.png,assets/equipment/photos/177_磷酸铁_磷酸铁锂_iron_phosphate.jpg
+178,镍钴锰盐,assets/equipment/placeholders/178_镍钴锰盐.png,assets/equipment/photos/178_镍钴锰盐_NMC_precursor.jpg
+179,硅料 / 多晶硅,assets/equipment/placeholders/179_硅料_多晶硅.png,assets/equipment/photos/179_硅料_多晶硅_polysilicon.jpg
+180,催化剂 / 分子筛,assets/equipment/placeholders/180_催化剂_分子筛.png,assets/equipment/photos/180_催化剂_分子筛_catalyst.jpg
+181,活性炭,assets/equipment/placeholders/181_活性炭.png,assets/equipment/photos/181_活性炭_activated_carbon.jpg
+182,离子交换树脂,assets/equipment/placeholders/182_离子交换树脂.png,assets/equipment/photos/182_离子交换树脂_ion_exchange_resin.jpg
+183,球形储罐 / 球罐,assets/equipment/placeholders/183_球形储罐_球罐.png,assets/equipment/photos/183_球形储罐_球罐_spherical_storage_tank.jpg
+184,卧式圆筒储罐,assets/equipment/placeholders/184_卧式圆筒储罐.png,assets/equipment/photos/184_卧式圆筒储罐_horizontal_cylindrical_tank.jpg
+185,立式圆筒储罐,assets/equipment/placeholders/185_立式圆筒储罐.png,assets/equipment/photos/185_立式圆筒储罐_vertical_cylindrical_tank.jpg
+186,立式料仓 / 锥底仓,assets/equipment/placeholders/186_立式料仓_锥底仓.png,assets/equipment/photos/186_立式料仓_锥底仓_vertical_hopper.jpg
+187,大型筒仓 / Silo,assets/equipment/placeholders/187_大型筒仓_Silo.png,assets/equipment/photos/187_大型筒仓_Silo_Silo.jpg
+188,露天料堆 / Stockpile,assets/equipment/tanks/silo.jpg,assets/equipment/photos/188_露天料堆_Stockpile_Stockpile.jpg
+189,矩形堆场料仓 / Storage Bay,assets/equipment/placeholders/189_矩形堆场料仓_Storage_Bay.png,assets/equipment/photos/189_矩形堆场料仓_Storage_Bay_Storage_Bay.jpg
+190,地下料斗 / Receiving Pit,assets/equipment/placeholders/190_地下料斗_Receiving_Pit.png,assets/equipment/photos/190_地下料斗_Receiving_Pit_Receiving_Pit.jpg

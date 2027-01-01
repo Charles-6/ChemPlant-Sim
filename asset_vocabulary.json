@@ -1,0 +1,3126 @@
+{
+  "version": 1,
+  "language": "zh-CN",
+  "entries": {
+    "离心泵": {
+      "name_zh": "离心泵",
+      "aliases": [
+        "centrifugal pump",
+        "end suction pump",
+        "radial pump",
+        "卧式离心泵",
+        "立式离心泵",
+        "单级离心泵"
+      ],
+      "category": "输送与储存",
+      "group": "泵类",
+      "type": "泵",
+      "spec": "Q 5–500 m³/h · H 10–150 m",
+      "name_en": "centrifugal pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "轴流泵": {
+      "name_zh": "轴流泵",
+      "aliases": [
+        "axial flow pump",
+        "axial pump",
+        "propeller pump",
+        "轴流式泵"
+      ],
+      "category": "输送与储存",
+      "group": "泵类",
+      "type": "泵",
+      "spec": "Q 500–20000 m³/h",
+      "name_en": "axial flow pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "齿轮泵": {
+      "name_zh": "齿轮泵",
+      "aliases": [
+        "gear pump",
+        "external gear pump",
+        "internal gear pump"
+      ],
+      "category": "输送与储存",
+      "group": "泵类",
+      "type": "泵",
+      "spec": "Q 1–100 m³/h",
+      "name_en": "gear pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "螺杆泵": {
+      "name_zh": "螺杆泵",
+      "aliases": [
+        "screw pump",
+        "progressive cavity pump",
+        "twin screw pump",
+        "single screw pump",
+        "PC pump"
+      ],
+      "category": "输送与储存",
+      "group": "泵类",
+      "type": "泵",
+      "spec": "Q 1–300 m³/h",
+      "name_en": "screw pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "隔膜泵": {
+      "name_zh": "隔膜泵",
+      "aliases": [
+        "diaphragm pump",
+        "air operated double diaphragm pump",
+        "AODD pump",
+        "气动隔膜泵"
+      ],
+      "category": "输送与储存",
+      "group": "泵类",
+      "type": "泵",
+      "spec": "计量/输送",
+      "name_en": "diaphragm pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "计量泵": {
+      "name_zh": "计量泵",
+      "aliases": [
+        "metering pump",
+        "dosing pump",
+        "proportioning pump"
+      ],
+      "category": "输送与储存",
+      "group": "泵类",
+      "type": "泵",
+      "spec": "精密计量",
+      "name_en": "metering pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "屏蔽泵 / 磁力泵": {
+      "name_zh": "屏蔽泵 / 磁力泵",
+      "aliases": [
+        "屏蔽泵",
+        "磁力泵",
+        "canned motor pump",
+        "magnetic drive pump",
+        "mag drive pump",
+        "屏蔽电泵",
+        "磁力驱动泵"
+      ],
+      "category": "输送与储存",
+      "group": "泵类",
+      "type": "泵",
+      "spec": "密闭输送",
+      "name_en": "canned motor pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "液下泵": {
+      "name_zh": "液下泵",
+      "aliases": [
+        "vertical sump pump",
+        "sump pump",
+        "submerged pump",
+        "立式液下泵"
+      ],
+      "category": "输送与储存",
+      "group": "泵类",
+      "type": "泵",
+      "spec": "槽罐排液",
+      "name_en": "vertical sump pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "杂质泵 / 浆料泵": {
+      "name_zh": "杂质泵 / 浆料泵",
+      "aliases": [
+        "杂质泵",
+        "浆料泵",
+        "slurry pump",
+        "mud pump",
+        "impurity pump",
+        "渣浆泵",
+        "泥浆泵"
+      ],
+      "category": "输送与储存",
+      "group": "泵类",
+      "type": "泵",
+      "spec": "含固液体",
+      "name_en": "slurry pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "往复压缩机": {
+      "name_zh": "往复压缩机",
+      "aliases": [
+        "reciprocating compressor",
+        "piston compressor"
+      ],
+      "category": "输送与储存",
+      "group": "气体机械",
+      "type": "压缩机",
+      "spec": "高压、小流量",
+      "name_en": "reciprocating compressor",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "离心压缩机": {
+      "name_zh": "离心压缩机",
+      "aliases": [
+        "centrifugal compressor",
+        "turbo compressor"
+      ],
+      "category": "输送与储存",
+      "group": "气体机械",
+      "type": "压缩机",
+      "spec": "大流量",
+      "name_en": "centrifugal compressor",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "螺杆压缩机": {
+      "name_zh": "螺杆压缩机",
+      "aliases": [
+        "screw compressor",
+        "rotary screw compressor"
+      ],
+      "category": "输送与储存",
+      "group": "气体机械",
+      "type": "压缩机",
+      "spec": "连续供气",
+      "name_en": "screw compressor",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "罗茨鼓风机": {
+      "name_zh": "罗茨鼓风机",
+      "aliases": [
+        "roots blower",
+        "roots lobe blower",
+        "罗茨风机"
+      ],
+      "category": "输送与储存",
+      "group": "气体机械",
+      "type": "压缩机",
+      "spec": "低压大流量",
+      "name_en": "roots blower",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "轴流 / 离心风机": {
+      "name_zh": "轴流 / 离心风机",
+      "aliases": [
+        "轴流",
+        "离心风机",
+        "axial fan",
+        "centrifugal fan",
+        "industrial fan",
+        "blower",
+        "轴流风机"
+      ],
+      "category": "输送与储存",
+      "group": "气体机械",
+      "type": "风机",
+      "spec": "通风 / 引风",
+      "name_en": "axial fan",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "水环真空泵": {
+      "name_zh": "水环真空泵",
+      "aliases": [
+        "liquid ring vacuum pump",
+        "water ring vacuum pump",
+        "水环泵"
+      ],
+      "category": "输送与储存",
+      "group": "真空设备",
+      "type": "泵",
+      "spec": "湿气 / 可凝气",
+      "name_en": "liquid ring vacuum pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "旋片真空泵": {
+      "name_zh": "旋片真空泵",
+      "aliases": [
+        "rotary vane vacuum pump",
+        "vane vacuum pump"
+      ],
+      "category": "输送与储存",
+      "group": "真空设备",
+      "type": "泵",
+      "spec": "实验 / 工艺真空",
+      "name_en": "rotary vane vacuum pump",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "储罐 / 原料罐": {
+      "name_zh": "储罐 / 原料罐",
+      "aliases": [
+        "储罐",
+        "原料罐",
+        "storage tank",
+        "feed tank",
+        "raw material tank",
+        "process tank",
+        "储槽",
+        "原料储罐"
+      ],
+      "category": "输送与储存",
+      "group": "储存设备",
+      "type": "罐",
+      "spec": "立式 / 卧式",
+      "name_en": "storage tank",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "球罐 / 压力容器": {
+      "name_zh": "球罐 / 压力容器",
+      "aliases": [
+        "球罐",
+        "压力容器",
+        "spherical tank",
+        "sphere tank",
+        "pressure vessel",
+        "球形储罐"
+      ],
+      "category": "输送与储存",
+      "group": "储存设备",
+      "type": "罐",
+      "spec": "压力容器",
+      "name_en": "spherical tank",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "料仓 / 筒仓": {
+      "name_zh": "料仓 / 筒仓",
+      "aliases": [
+        "料仓",
+        "筒仓",
+        "hopper",
+        "bin",
+        "silo",
+        "storage silo",
+        "料斗",
+        "粉料仓"
+      ],
+      "category": "输送与储存",
+      "group": "储存设备",
+      "type": "仓",
+      "spec": "粉体 / 颗粒",
+      "name_en": "hopper",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "管道与阀组": {
+      "name_zh": "管道与阀组",
+      "aliases": [
+        "piping manifold",
+        "pipe rack piping",
+        "pipework",
+        "管线",
+        "管道系统"
+      ],
+      "category": "输送与储存",
+      "group": "管道阀门",
+      "type": "管道",
+      "spec": "管廊 / 阀组",
+      "name_en": "piping manifold",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "阀门组": {
+      "name_zh": "阀门组",
+      "aliases": [
+        "valve manifold",
+        "valve assembly",
+        "valve station",
+        "阀组"
+      ],
+      "category": "输送与储存",
+      "group": "管道阀门",
+      "type": "阀",
+      "spec": "隔离 / 调节 / 止回",
+      "name_en": "valve manifold",
+      "abbreviations": [],
+      "category_en": "Transport & Storage"
+    },
+    "安全阀 / 爆破片": {
+      "name_zh": "安全阀 / 爆破片",
+      "aliases": [
+        "安全阀",
+        "爆破片",
+        "safety relief valve",
+        "pressure safety valve",
+        "PSV",
+        "rupture disc",
+        "bursting disc",
+        "爆破膜片"
+      ],
+      "category": "输送与储存",
+      "group": "安全附件",
+      "type": "阀",
+      "spec": "保护附件",
+      "name_en": "safety relief valve",
+      "abbreviations": [
+        "PSV"
+      ],
+      "category_en": "Transport & Storage"
+    },
+    "搅拌釜": {
+      "name_zh": "搅拌釜",
+      "aliases": [
+        "agitated vessel",
+        "stirred tank",
+        "mixing tank",
+        "stirred reactor",
+        "搅拌罐",
+        "搅拌反应釜"
+      ],
+      "category": "混合与反应",
+      "group": "混合设备",
+      "type": "反应釜",
+      "spec": "桨式 / 涡轮 / 锚式",
+      "name_en": "agitated vessel",
+      "abbreviations": [],
+      "category_en": "Mixing & Reaction"
+    },
+    "推进式搅拌器": {
+      "name_zh": "推进式搅拌器",
+      "aliases": [
+        "propeller agitator",
+        "propeller mixer",
+        "axial flow impeller",
+        "推进桨"
+      ],
+      "category": "混合与反应",
+      "group": "搅拌设备",
+      "type": "搅拌",
+      "spec": "轴向流",
+      "name_en": "propeller agitator",
+      "abbreviations": [],
+      "category_en": "Mixing & Reaction"
+    },
+    "涡轮式搅拌器": {
+      "name_zh": "涡轮式搅拌器",
+      "aliases": [
+        "turbine agitator",
+        "turbine impeller",
+        "radial flow impeller"
+      ],
+      "category": "混合与反应",
+      "group": "搅拌设备",
+      "type": "搅拌",
+      "spec": "径向流",
+      "name_en": "turbine agitator",
+      "abbreviations": [],
+      "category_en": "Mixing & Reaction"
+    },
+    "锚式 / 框式搅拌器": {
+      "name_zh": "锚式 / 框式搅拌器",
+      "aliases": [
+        "锚式",
+        "框式搅拌器",
+        "anchor agitator",
+        "frame agitator",
+        "gate agitator",
+        "锚式桨",
+        "框式桨"
+      ],
+      "category": "混合与反应",
+      "group": "搅拌设备",
+      "type": "搅拌",
+      "spec": "刮壁",
+      "name_en": "anchor agitator",
+      "abbreviations": [],
+      "category_en": "Mixing & Reaction"
+    },
+    "螺带搅拌器": {
+      "name_zh": "螺带搅拌器",
+      "aliases": [
+        "helical ribbon agitator",
+        "ribbon mixer",
+        "螺带桨"
+      ],
+      "category": "混合与反应",
+      "group": "搅拌设备",
+      "type": "搅拌",
+      "spec": "高黏体系",
+      "name_en": "helical ribbon agitator",
+      "abbreviations": [],
+      "category_en": "Mixing & Reaction"
+    },
+    "静态混合器": {
+      "name_zh": "静态混合器",
+      "aliases": [
+        "static mixer",
+        "motionless mixer",
+        "管道混合器"
+      ],
+      "category": "混合与反应",
+      "group": "管道混合",
+      "type": "管道",
+      "spec": "连续混合",
+      "name_en": "static mixer",
+      "abbreviations": [],
+      "category_en": "Mixing & Reaction"
+    },
+    "捏合机": {
+      "name_zh": "捏合机",
+      "aliases": [
+        "kneader",
+        "sigma blade mixer",
+        "密炼机"
+      ],
+      "category": "混合与反应",
+      "group": "混合设备",
+      "type": "反应釜",
+      "spec": "膏体 / 高黏",
+      "name_en": "kneader",
+      "abbreviations": [],
+      "category_en": "Mixing & Reaction"
+    },
+    "胶体磨 / 均质机": {
+      "name_zh": "胶体磨 / 均质机",
+      "aliases": [
+        "胶体磨",
+        "均质机",
+        "colloid mill",
+        "homogenizer",
+        "high shear mixer",
+        "高剪切均质机"
+      ],
+      "category": "混合与反应",
+      "group": "分散设备",
+      "type": "机器",
+      "spec": "乳化 / 均质",
+      "name_en": "colloid mill",
+      "abbreviations": [],
+      "category_en": "Mixing & Reaction"
+    },
+    "反应器（CSTR）": {
+      "name_zh": "反应器（CSTR）",
+      "aliases": [
+        "反应器",
+        "CSTR",
+        "continuous stirred tank reactor",
+        "continuous stirred tank",
+        "连续搅拌釜式反应器"
+      ],
+      "category": "混合与反应",
+      "group": "反应设备",
+      "type": "反应釜",
+      "spec": "连续反应",
+      "name_en": "CSTR",
+      "abbreviations": [
+        "CSTR"
+      ],
+      "category_en": "Mixing & Reaction"
+    },
+    "管式反应器": {
+      "name_zh": "管式反应器",
+      "aliases": [
+        "tubular reactor",
+        "plug flow reactor",
+        "PFR",
+        "管式反应釜"
+      ],
+      "category": "混合与反应",
+      "group": "反应设备",
+      "type": "管道",
+      "spec": "连续反应",
+      "name_en": "tubular reactor",
+      "abbreviations": [
+        "PFR"
+      ],
+      "category_en": "Mixing & Reaction"
+    },
+    "固定床反应器": {
+      "name_zh": "固定床反应器",
+      "aliases": [
+        "fixed bed reactor",
+        "packed bed reactor",
+        "固定床反应器"
+      ],
+      "category": "混合与反应",
+      "group": "反应设备",
+      "type": "塔",
+      "spec": "催化反应",
+      "name_en": "fixed bed reactor",
+      "abbreviations": [],
+      "category_en": "Mixing & Reaction"
+    },
+    "流化床反应器": {
+      "name_zh": "流化床反应器",
+      "aliases": [
+        "fluidized bed reactor",
+        "fluidised bed reactor",
+        "FBR"
+      ],
+      "category": "混合与反应",
+      "group": "反应设备",
+      "type": "塔",
+      "spec": "气固反应",
+      "name_en": "fluidized bed reactor",
+      "abbreviations": [
+        "FBR"
+      ],
+      "category_en": "Mixing & Reaction"
+    },
+    "板框压滤机": {
+      "name_zh": "板框压滤机",
+      "aliases": [
+        "plate and frame filter press",
+        "plate frame press",
+        "filter press",
+        "板框过滤机"
+      ],
+      "category": "过滤与固液分离",
+      "group": "过滤设备",
+      "type": "过滤",
+      "spec": "滤饼 / 悬浮液",
+      "name_en": "plate and frame filter press",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "厢式压滤机": {
+      "name_zh": "厢式压滤机",
+      "aliases": [
+        "chamber filter press",
+        "recessed plate filter press",
+        "箱式压滤机"
+      ],
+      "category": "过滤与固液分离",
+      "group": "过滤设备",
+      "type": "过滤",
+      "spec": "细颗粒",
+      "name_en": "chamber filter press",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "叶滤机": {
+      "name_zh": "叶滤机",
+      "aliases": [
+        "leaf filter",
+        "pressure leaf filter",
+        "vertical pressure leaf filter"
+      ],
+      "category": "过滤与固液分离",
+      "group": "过滤设备",
+      "type": "过滤",
+      "spec": "精密 / 大面积",
+      "name_en": "leaf filter",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "转筒真空过滤机": {
+      "name_zh": "转筒真空过滤机",
+      "aliases": [
+        "rotary vacuum drum filter",
+        "drum vacuum filter",
+        "RVDF",
+        "转鼓真空过滤机"
+      ],
+      "category": "过滤与固液分离",
+      "group": "过滤设备",
+      "type": "过滤",
+      "spec": "连续过滤",
+      "name_en": "rotary vacuum drum filter",
+      "abbreviations": [
+        "RVDF"
+      ],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "离心过滤机": {
+      "name_zh": "离心过滤机",
+      "aliases": [
+        "peeler centrifuge",
+        "filtering centrifuge",
+        "过滤式离心机"
+      ],
+      "category": "过滤与固液分离",
+      "group": "离心设备",
+      "type": "离心机",
+      "spec": "晶浆脱液",
+      "name_en": "peeler centrifuge",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "沉降式离心机": {
+      "name_zh": "沉降式离心机",
+      "aliases": [
+        "decanter centrifuge",
+        "solid bowl centrifuge",
+        "沉降离心机"
+      ],
+      "category": "过滤与固液分离",
+      "group": "离心设备",
+      "type": "离心机",
+      "spec": "细颗粒悬浮液",
+      "name_en": "decanter centrifuge",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "增稠器 / 沉降槽": {
+      "name_zh": "增稠器 / 沉降槽",
+      "aliases": [
+        "增稠器",
+        "沉降槽",
+        "thickener",
+        "clarifier",
+        "settling tank",
+        "沉降池",
+        "浓密机"
+      ],
+      "category": "过滤与固液分离",
+      "group": "沉降设备",
+      "type": "罐",
+      "spec": "固液分层",
+      "name_en": "thickener",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "旋液分离器": {
+      "name_zh": "旋液分离器",
+      "aliases": [
+        "hydrocyclone",
+        "liquid cyclone",
+        "旋流器"
+      ],
+      "category": "过滤与固液分离",
+      "group": "旋流设备",
+      "type": "塔",
+      "spec": "矿浆 / 颗粒",
+      "name_en": "hydrocyclone",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "袋式过滤器": {
+      "name_zh": "袋式过滤器",
+      "aliases": [
+        "bag filter housing",
+        "filter bag vessel",
+        "袋式过滤机"
+      ],
+      "category": "过滤与固液分离",
+      "group": "过滤设备",
+      "type": "过滤",
+      "spec": "液体过滤",
+      "name_en": "bag filter housing",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "滤芯 / 膜过滤器": {
+      "name_zh": "滤芯 / 膜过滤器",
+      "aliases": [
+        "滤芯",
+        "膜过滤器",
+        "cartridge filter",
+        "membrane filter",
+        "filter cartridge",
+        "滤芯过滤器"
+      ],
+      "category": "过滤与固液分离",
+      "group": "过滤设备",
+      "type": "过滤",
+      "spec": "精滤",
+      "name_en": "cartridge filter",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "压滤洗涤单元": {
+      "name_zh": "压滤洗涤单元",
+      "aliases": [
+        "filter cake washing",
+        "filter press washing unit",
+        "滤饼洗涤"
+      ],
+      "category": "过滤与固液分离",
+      "group": "过滤设备",
+      "type": "过滤",
+      "spec": "滤饼洗涤",
+      "name_en": "filter cake washing",
+      "abbreviations": [],
+      "category_en": "Filtration & Solid-Liquid Separation"
+    },
+    "降尘室": {
+      "name_zh": "降尘室",
+      "aliases": [
+        "settling chamber",
+        "gravity dust chamber",
+        "dust settling chamber"
+      ],
+      "category": "气固分离与塔器",
+      "group": "除尘设备",
+      "type": "塔",
+      "spec": "粗颗粒",
+      "name_en": "settling chamber",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "旋风分离器": {
+      "name_zh": "旋风分离器",
+      "aliases": [
+        "cyclone separator",
+        "cyclone dust collector",
+        "cyclone collector",
+        "旋风除尘器"
+      ],
+      "category": "气固分离与塔器",
+      "group": "除尘设备",
+      "type": "塔",
+      "spec": "气固分离",
+      "name_en": "cyclone separator",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "袋式除尘器": {
+      "name_zh": "袋式除尘器",
+      "aliases": [
+        "baghouse",
+        "bag filter dust collector",
+        "fabric filter",
+        "布袋除尘器"
+      ],
+      "category": "气固分离与塔器",
+      "group": "除尘设备",
+      "type": "过滤",
+      "spec": "细粉尘",
+      "name_en": "baghouse",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "电除尘器": {
+      "name_zh": "电除尘器",
+      "aliases": [
+        "electrostatic precipitator",
+        "ESP",
+        "静电除尘器"
+      ],
+      "category": "气固分离与塔器",
+      "group": "除尘设备",
+      "type": "塔",
+      "spec": "烟气净化",
+      "name_en": "electrostatic precipitator",
+      "abbreviations": [
+        "ESP"
+      ],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "湿式洗涤塔": {
+      "name_zh": "湿式洗涤塔",
+      "aliases": [
+        "wet scrubber",
+        "scrubbing tower",
+        "packed scrubber",
+        "湿法洗涤器"
+      ],
+      "category": "气固分离与塔器",
+      "group": "除尘设备",
+      "type": "塔",
+      "spec": "洗涤",
+      "name_en": "wet scrubber",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "板式塔": {
+      "name_zh": "板式塔",
+      "aliases": [
+        "plate column",
+        "tray column",
+        "trayed tower",
+        "板式精馏塔"
+      ],
+      "category": "气固分离与塔器",
+      "group": "传质设备",
+      "type": "塔",
+      "spec": "精馏 / 吸收",
+      "name_en": "plate column",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "填料塔": {
+      "name_zh": "填料塔",
+      "aliases": [
+        "packed column",
+        "packed tower",
+        "填料精馏塔"
+      ],
+      "category": "气固分离与塔器",
+      "group": "传质设备",
+      "type": "塔",
+      "spec": "吸收 / 精馏",
+      "name_en": "packed column",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "泡罩塔板": {
+      "name_zh": "泡罩塔板",
+      "aliases": [
+        "bubble cap tray",
+        "bubble cap plate"
+      ],
+      "category": "气固分离与塔器",
+      "group": "塔内件",
+      "type": "塔",
+      "spec": "塔内件",
+      "name_en": "bubble cap tray",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "筛板塔板": {
+      "name_zh": "筛板塔板",
+      "aliases": [
+        "sieve tray",
+        "perforated tray"
+      ],
+      "category": "气固分离与塔器",
+      "group": "塔内件",
+      "type": "塔",
+      "spec": "塔内件",
+      "name_en": "sieve tray",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "浮阀塔板": {
+      "name_zh": "浮阀塔板",
+      "aliases": [
+        "valve tray",
+        "浮阀塔盘"
+      ],
+      "category": "气固分离与塔器",
+      "group": "塔内件",
+      "type": "塔",
+      "spec": "塔内件",
+      "name_en": "valve tray",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "填料支承 / 液体分布器": {
+      "name_zh": "填料支承 / 液体分布器",
+      "aliases": [
+        "填料支承",
+        "液体分布器",
+        "packing support",
+        "liquid distributor",
+        "liquid redistributor",
+        "填料支撑"
+      ],
+      "category": "气固分离与塔器",
+      "group": "塔内件",
+      "type": "塔",
+      "spec": "塔内件",
+      "name_en": "packing support",
+      "abbreviations": [],
+      "category_en": "Gas-Solid Separation & Columns"
+    },
+    "混合澄清槽": {
+      "name_zh": "混合澄清槽",
+      "aliases": [
+        "mixer settler",
+        "mixer-settler",
+        "萃取混合澄清槽"
+      ],
+      "category": "萃取结晶吸附膜",
+      "group": "萃取设备",
+      "type": "罐",
+      "spec": "液液萃取",
+      "name_en": "mixer settler",
+      "abbreviations": [],
+      "category_en": "Extraction, Crystallization, Adsorption & Membranes"
+    },
+    "转盘萃取塔": {
+      "name_zh": "转盘萃取塔",
+      "aliases": [
+        "rotating disc contactor",
+        "rotating disk contactor",
+        "RDC extractor"
+      ],
+      "category": "萃取结晶吸附膜",
+      "group": "萃取设备",
+      "type": "塔",
+      "spec": "液液萃取",
+      "name_en": "rotating disc contactor",
+      "abbreviations": [],
+      "category_en": "Extraction, Crystallization, Adsorption & Membranes"
+    },
+    "离心萃取机": {
+      "name_zh": "离心萃取机",
+      "aliases": [
+        "centrifugal extractor",
+        "centrifugal contactor",
+        "annular centrifugal extractor"
+      ],
+      "category": "萃取结晶吸附膜",
+      "group": "萃取设备",
+      "type": "离心机",
+      "spec": "快速分相",
+      "name_en": "centrifugal extractor",
+      "abbreviations": [],
+      "category_en": "Extraction, Crystallization, Adsorption & Membranes"
+    },
+    "冷却结晶器": {
+      "name_zh": "冷却结晶器",
+      "aliases": [
+        "cooling crystallizer",
+        "crystallization vessel",
+        "冷却结晶釜"
+      ],
+      "category": "萃取结晶吸附膜",
+      "group": "结晶设备",
+      "type": "结晶器",
+      "spec": "结晶",
+      "name_en": "cooling crystallizer",
+      "abbreviations": [],
+      "category_en": "Extraction, Crystallization, Adsorption & Membranes"
+    },
+    "蒸发结晶器": {
+      "name_zh": "蒸发结晶器",
+      "aliases": [
+        "evaporative crystallizer",
+        "evaporation crystallizer"
+      ],
+      "category": "萃取结晶吸附膜",
+      "group": "结晶设备",
+      "type": "结晶器",
+      "spec": "浓缩结晶",
+      "name_en": "evaporative crystallizer",
+      "abbreviations": [],
+      "category_en": "Extraction, Crystallization, Adsorption & Membranes"
+    },
+    "DTB / Oslo 结晶器": {
+      "name_zh": "DTB / Oslo 结晶器",
+      "aliases": [
+        "DTB",
+        "Oslo 结晶器",
+        "DTB crystallizer",
+        "draft tube baffle crystallizer",
+        "Oslo crystallizer",
+        "奥斯陆结晶器"
+      ],
+      "category": "萃取结晶吸附膜",
+      "group": "结晶设备",
+      "type": "结晶器",
+      "spec": "晶体粒度控制",
+      "name_en": "DTB",
+      "abbreviations": [
+        "DTB"
+      ],
+      "category_en": "Extraction, Crystallization, Adsorption & Membranes"
+    },
+    "固定床吸附器": {
+      "name_zh": "固定床吸附器",
+      "aliases": [
+        "fixed bed adsorber",
+        "adsorption column",
+        "吸附塔",
+        "活性炭吸附塔"
+      ],
+      "category": "萃取结晶吸附膜",
+      "group": "吸附设备",
+      "type": "塔",
+      "spec": "吸附 / PSA概念",
+      "name_en": "fixed bed adsorber",
+      "abbreviations": [],
+      "category_en": "Extraction, Crystallization, Adsorption & Membranes"
+    },
+    "膜分离组件 MF/UF/NF/RO": {
+      "name_zh": "膜分离组件 MF/UF/NF/RO",
+      "aliases": [
+        "膜分离组件 MF",
+        "UF",
+        "NF",
+        "RO",
+        "membrane module",
+        "RO membrane module",
+        "ultrafiltration module",
+        "nanofiltration module",
+        "microfiltration module",
+        "反渗透膜组件",
+        "超滤膜组件"
+      ],
+      "category": "萃取结晶吸附膜",
+      "group": "膜设备",
+      "type": "膜",
+      "spec": "膜分离",
+      "name_en": "膜分离组件 MF",
+      "abbreviations": [
+        "UF",
+        "NF",
+        "RO"
+      ],
+      "category_en": "Extraction, Crystallization, Adsorption & Membranes"
+    },
+    "电渗析器": {
+      "name_zh": "电渗析器",
+      "aliases": [
+        "electrodialysis stack",
+        "electrodialysis unit",
+        "ED stack"
+      ],
+      "category": "萃取结晶吸附膜",
+      "group": "膜设备",
+      "type": "膜",
+      "spec": "脱盐",
+      "name_en": "electrodialysis stack",
+      "abbreviations": [],
+      "category_en": "Extraction, Crystallization, Adsorption & Membranes"
+    },
+    "管壳式换热器": {
+      "name_zh": "管壳式换热器",
+      "aliases": [
+        "shell and tube heat exchanger",
+        "shell tube exchanger",
+        "STHE",
+        "管壳换热器"
+      ],
+      "category": "换热与蒸发",
+      "group": "换热设备",
+      "type": "换热器",
+      "spec": "工业通用",
+      "name_en": "shell and tube heat exchanger",
+      "abbreviations": [
+        "STHE"
+      ],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "板式换热器": {
+      "name_zh": "板式换热器",
+      "aliases": [
+        "plate heat exchanger",
+        "plate and frame heat exchanger",
+        "PHE",
+        "板换"
+      ],
+      "category": "换热与蒸发",
+      "group": "换热设备",
+      "type": "换热器",
+      "spec": "紧凑 / 易拆洗",
+      "name_en": "plate heat exchanger",
+      "abbreviations": [
+        "PHE"
+      ],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "套管式换热器": {
+      "name_zh": "套管式换热器",
+      "aliases": [
+        "double pipe heat exchanger",
+        "hairpin heat exchanger",
+        "管中管换热器"
+      ],
+      "category": "换热与蒸发",
+      "group": "换热设备",
+      "type": "换热器",
+      "spec": "高压小流量",
+      "name_en": "double pipe heat exchanger",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "螺旋板式换热器": {
+      "name_zh": "螺旋板式换热器",
+      "aliases": [
+        "spiral plate heat exchanger",
+        "spiral heat exchanger"
+      ],
+      "category": "换热与蒸发",
+      "group": "换热设备",
+      "type": "换热器",
+      "spec": "黏性介质",
+      "name_en": "spiral plate heat exchanger",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "翅片管空冷器": {
+      "name_zh": "翅片管空冷器",
+      "aliases": [
+        "air cooled heat exchanger",
+        "finned tube cooler",
+        "air cooler",
+        "空冷器"
+      ],
+      "category": "换热与蒸发",
+      "group": "换热设备",
+      "type": "换热器",
+      "spec": "空冷",
+      "name_en": "air cooled heat exchanger",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "夹套釜": {
+      "name_zh": "夹套釜",
+      "aliases": [
+        "jacketed vessel",
+        "jacketed tank",
+        "jacketed reactor",
+        "夹套反应釜"
+      ],
+      "category": "换热与蒸发",
+      "group": "换热设备",
+      "type": "反应釜",
+      "spec": "釜式换热",
+      "name_en": "jacketed vessel",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "冷凝器": {
+      "name_zh": "冷凝器",
+      "aliases": [
+        "condenser",
+        "surface condenser",
+        "蒸汽冷凝器"
+      ],
+      "category": "换热与蒸发",
+      "group": "换热设备",
+      "type": "换热器",
+      "spec": "冷凝",
+      "name_en": "condenser",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "再沸器": {
+      "name_zh": "再沸器",
+      "aliases": [
+        "reboiler",
+        "kettle reboiler",
+        "thermosyphon reboiler"
+      ],
+      "category": "换热与蒸发",
+      "group": "换热设备",
+      "type": "换热器",
+      "spec": "精馏配套",
+      "name_en": "reboiler",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "中央循环管蒸发器": {
+      "name_zh": "中央循环管蒸发器",
+      "aliases": [
+        "calandria evaporator",
+        "Robert evaporator",
+        "central circulation evaporator"
+      ],
+      "category": "换热与蒸发",
+      "group": "蒸发设备",
+      "type": "蒸发器",
+      "spec": "蒸发浓缩",
+      "name_en": "calandria evaporator",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "升膜 / 降膜蒸发器": {
+      "name_zh": "升膜 / 降膜蒸发器",
+      "aliases": [
+        "升膜",
+        "降膜蒸发器",
+        "rising film evaporator",
+        "falling film evaporator",
+        "long tube evaporator"
+      ],
+      "category": "换热与蒸发",
+      "group": "蒸发设备",
+      "type": "蒸发器",
+      "spec": "热敏液体",
+      "name_en": "rising film evaporator",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "强制循环蒸发器": {
+      "name_zh": "强制循环蒸发器",
+      "aliases": [
+        "forced circulation evaporator",
+        "FC evaporator"
+      ],
+      "category": "换热与蒸发",
+      "group": "蒸发设备",
+      "type": "蒸发器",
+      "spec": "高循环",
+      "name_en": "forced circulation evaporator",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "刮板薄膜蒸发器": {
+      "name_zh": "刮板薄膜蒸发器",
+      "aliases": [
+        "wiped film evaporator",
+        "agitated thin film evaporator",
+        "scraped surface evaporator",
+        "短程蒸发器"
+      ],
+      "category": "换热与蒸发",
+      "group": "蒸发设备",
+      "type": "蒸发器",
+      "spec": "高黏 / 热敏",
+      "name_en": "wiped film evaporator",
+      "abbreviations": [],
+      "category_en": "Heat Transfer & Evaporation"
+    },
+    "厢式干燥器": {
+      "name_zh": "厢式干燥器",
+      "aliases": [
+        "tray dryer",
+        "cabinet dryer",
+        "batch tray dryer",
+        "烘箱干燥器"
+      ],
+      "category": "干燥与固体加工",
+      "group": "干燥设备",
+      "type": "干燥器",
+      "spec": "间歇",
+      "name_en": "tray dryer",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "带式干燥器": {
+      "name_zh": "带式干燥器",
+      "aliases": [
+        "belt dryer",
+        "conveyor dryer",
+        "mesh belt dryer",
+        "网带干燥机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "干燥设备",
+      "type": "干燥器",
+      "spec": "连续颗粒",
+      "name_en": "belt dryer",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "回转窑 / 转筒干燥器": {
+      "name_zh": "回转窑 / 转筒干燥器",
+      "aliases": [
+        "回转窑",
+        "转筒干燥器",
+        "rotary kiln",
+        "rotary dryer",
+        "drum dryer",
+        "rotary drum dryer",
+        "回转干燥机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "干燥设备",
+      "type": "干燥器",
+      "spec": "大批量",
+      "name_en": "rotary kiln",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "气流干燥器": {
+      "name_zh": "气流干燥器",
+      "aliases": [
+        "flash dryer",
+        "pneumatic dryer",
+        "气流烘干机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "干燥设备",
+      "type": "干燥器",
+      "spec": "粉体",
+      "name_en": "flash dryer",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "喷雾干燥塔": {
+      "name_zh": "喷雾干燥塔",
+      "aliases": [
+        "spray dryer",
+        "spray drying tower",
+        "喷雾干燥机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "干燥设备",
+      "type": "干燥器",
+      "spec": "溶液 / 浆料",
+      "name_en": "spray dryer",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "流化床干燥器": {
+      "name_zh": "流化床干燥器",
+      "aliases": [
+        "fluid bed dryer",
+        "fluidized bed dryer",
+        "沸腾床干燥器"
+      ],
+      "category": "干燥与固体加工",
+      "group": "干燥设备",
+      "type": "干燥器",
+      "spec": "颗粒",
+      "name_en": "fluid bed dryer",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "真空 / 冷冻干燥机": {
+      "name_zh": "真空 / 冷冻干燥机",
+      "aliases": [
+        "真空",
+        "冷冻干燥机",
+        "vacuum dryer",
+        "freeze dryer",
+        "lyophilizer",
+        "真空干燥箱",
+        "冻干机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "干燥设备",
+      "type": "干燥器",
+      "spec": "热敏物料",
+      "name_en": "vacuum dryer",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "颚式破碎机": {
+      "name_zh": "颚式破碎机",
+      "aliases": [
+        "jaw crusher",
+        "颚破"
+      ],
+      "category": "干燥与固体加工",
+      "group": "粉体加工",
+      "type": "机器",
+      "spec": "粗碎",
+      "name_en": "jaw crusher",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "锤式破碎机": {
+      "name_zh": "锤式破碎机",
+      "aliases": [
+        "hammer mill",
+        "hammer crusher",
+        "锤破"
+      ],
+      "category": "干燥与固体加工",
+      "group": "粉体加工",
+      "type": "机器",
+      "spec": "中碎",
+      "name_en": "hammer mill",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "辊式破碎机": {
+      "name_zh": "辊式破碎机",
+      "aliases": [
+        "roll crusher",
+        "roller crusher",
+        "辊破"
+      ],
+      "category": "干燥与固体加工",
+      "group": "粉体加工",
+      "type": "机器",
+      "spec": "中细碎",
+      "name_en": "roll crusher",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "球磨机": {
+      "name_zh": "球磨机",
+      "aliases": [
+        "ball mill",
+        "球磨"
+      ],
+      "category": "干燥与固体加工",
+      "group": "粉体加工",
+      "type": "机器",
+      "spec": "细磨",
+      "name_en": "ball mill",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "气流磨": {
+      "name_zh": "气流磨",
+      "aliases": [
+        "jet mill",
+        "fluid energy mill",
+        "气流粉碎机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "粉体加工",
+      "type": "机器",
+      "spec": "超细粉",
+      "name_en": "jet mill",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "振动筛": {
+      "name_zh": "振动筛",
+      "aliases": [
+        "vibrating screen",
+        "vibratory sieve",
+        "筛分机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "筛分设备",
+      "type": "筛",
+      "spec": "粒度分级",
+      "name_en": "vibrating screen",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "带式输送机": {
+      "name_zh": "带式输送机",
+      "aliases": [
+        "belt conveyor",
+        "conveyor belt",
+        "皮带输送机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "固体输送",
+      "type": "输送机",
+      "spec": "散料",
+      "name_en": "belt conveyor",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "螺旋输送机": {
+      "name_zh": "螺旋输送机",
+      "aliases": [
+        "screw conveyor",
+        "auger conveyor",
+        "螺旋给料机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "固体输送",
+      "type": "输送机",
+      "spec": "封闭输送",
+      "name_en": "screw conveyor",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "斗式提升机": {
+      "name_zh": "斗式提升机",
+      "aliases": [
+        "bucket elevator",
+        "斗提机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "固体输送",
+      "type": "输送机",
+      "spec": "垂直输送",
+      "name_en": "bucket elevator",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "气力输送系统": {
+      "name_zh": "气力输送系统",
+      "aliases": [
+        "pneumatic conveying system",
+        "pneumatic conveyor",
+        "气送系统"
+      ],
+      "category": "干燥与固体加工",
+      "group": "固体输送",
+      "type": "输送机",
+      "spec": "粉体",
+      "name_en": "pneumatic conveying system",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "V型 / 双锥混合机": {
+      "name_zh": "V型 / 双锥混合机",
+      "aliases": [
+        "V型",
+        "双锥混合机",
+        "V blender",
+        "V cone blender",
+        "double cone blender",
+        "双锥混合器"
+      ],
+      "category": "干燥与固体加工",
+      "group": "固体混合",
+      "type": "机器",
+      "spec": "粉体混合",
+      "name_en": "V型",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "犁刀混合机": {
+      "name_zh": "犁刀混合机",
+      "aliases": [
+        "ploughshare mixer",
+        "plowshare mixer",
+        "犁刀式混合机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "固体混合",
+      "type": "机器",
+      "spec": "粉体混合",
+      "name_en": "ploughshare mixer",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "压片 / 辊压造粒机": {
+      "name_zh": "压片 / 辊压造粒机",
+      "aliases": [
+        "压片",
+        "辊压造粒机",
+        "roller compactor",
+        "roller compaction",
+        "tablet press",
+        "辊压机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "成型造粒",
+      "type": "机器",
+      "spec": "造粒",
+      "name_en": "roller compactor",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "挤出造粒机": {
+      "name_zh": "挤出造粒机",
+      "aliases": [
+        "extrusion granulator",
+        "screw extruder",
+        "挤压造粒机"
+      ],
+      "category": "干燥与固体加工",
+      "group": "成型造粒",
+      "type": "机器",
+      "spec": "造粒",
+      "name_en": "extrusion granulator",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "回转窑 / 焙烧炉": {
+      "name_zh": "回转窑 / 焙烧炉",
+      "aliases": [
+        "回转窑",
+        "焙烧炉",
+        "rotary kiln",
+        "rotary calciner",
+        "calcination kiln",
+        "回转焙烧窑"
+      ],
+      "category": "干燥与固体加工",
+      "group": "热处理设备",
+      "type": "炉",
+      "spec": "热处理",
+      "name_en": "rotary kiln",
+      "abbreviations": [],
+      "category_en": "Drying & Solids Processing"
+    },
+    "感应炉 / 电弧炉": {
+      "name_zh": "感应炉 / 电弧炉",
+      "aliases": [
+        "感应炉",
+        "电弧炉",
+        "induction furnace",
+        "electric arc furnace",
+        "EAF",
+        "电弧冶炼炉"
+      ],
+      "category": "干燥与固体加工",
+      "group": "热处理设备",
+      "type": "炉",
+      "spec": "熔炼",
+      "name_en": "induction furnace",
+      "abbreviations": [
+        "EAF"
+      ],
+      "category_en": "Drying & Solids Processing"
+    },
+    "孔板流量计": {
+      "name_zh": "孔板流量计",
+      "aliases": [
+        "orifice plate flow meter",
+        "orifice flowmeter",
+        "orifice meter",
+        "孔板流量变送器"
+      ],
+      "category": "仪表与控制",
+      "group": "流量仪表",
+      "type": "仪表",
+      "spec": "差压式",
+      "name_en": "orifice plate flow meter",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "文丘里流量计": {
+      "name_zh": "文丘里流量计",
+      "aliases": [
+        "Venturi flow meter",
+        "Venturi meter",
+        "文丘里管流量计"
+      ],
+      "category": "仪表与控制",
+      "group": "流量仪表",
+      "type": "仪表",
+      "spec": "低压损",
+      "name_en": "Venturi flow meter",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "转子流量计": {
+      "name_zh": "转子流量计",
+      "aliases": [
+        "rotameter",
+        "variable area flow meter",
+        "浮子流量计"
+      ],
+      "category": "仪表与控制",
+      "group": "流量仪表",
+      "type": "仪表",
+      "spec": "就地指示",
+      "name_en": "rotameter",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "电磁流量计": {
+      "name_zh": "电磁流量计",
+      "aliases": [
+        "magnetic flow meter",
+        "electromagnetic flowmeter",
+        "mag meter"
+      ],
+      "category": "仪表与控制",
+      "group": "流量仪表",
+      "type": "仪表",
+      "spec": "导电液体",
+      "name_en": "magnetic flow meter",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "科里奥利质量流量计": {
+      "name_zh": "科里奥利质量流量计",
+      "aliases": [
+        "Coriolis mass flow meter",
+        "Coriolis meter",
+        "科氏质量流量计"
+      ],
+      "category": "仪表与控制",
+      "group": "流量仪表",
+      "type": "仪表",
+      "spec": "质量流量",
+      "name_en": "Coriolis mass flow meter",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "涡街 / 涡轮流量计": {
+      "name_zh": "涡街 / 涡轮流量计",
+      "aliases": [
+        "涡街",
+        "涡轮流量计",
+        "vortex flow meter",
+        "turbine flow meter",
+        "vortex shedding meter"
+      ],
+      "category": "仪表与控制",
+      "group": "流量仪表",
+      "type": "仪表",
+      "spec": "流量",
+      "name_en": "vortex flow meter",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "压力表 / 压差变送器": {
+      "name_zh": "压力表 / 压差变送器",
+      "aliases": [
+        "压力表",
+        "压差变送器",
+        "pressure gauge",
+        "differential pressure transmitter",
+        "DP transmitter",
+        "压力变送器",
+        "差压计"
+      ],
+      "category": "仪表与控制",
+      "group": "压力仪表",
+      "type": "仪表",
+      "spec": "压力 / 压差",
+      "name_en": "pressure gauge",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "热电偶 / Pt100": {
+      "name_zh": "热电偶 / Pt100",
+      "aliases": [
+        "热电偶",
+        "Pt100",
+        "thermocouple",
+        "RTD",
+        "resistance temperature detector",
+        "温度传感器"
+      ],
+      "category": "仪表与控制",
+      "group": "温度仪表",
+      "type": "仪表",
+      "spec": "温度",
+      "name_en": "Pt100",
+      "abbreviations": [
+        "RTD"
+      ],
+      "category_en": "Instrumentation & Control"
+    },
+    "雷达 / 差压液位计": {
+      "name_zh": "雷达 / 差压液位计",
+      "aliases": [
+        "雷达",
+        "差压液位计",
+        "radar level transmitter",
+        "radar level gauge",
+        "differential pressure level transmitter",
+        "液位变送器"
+      ],
+      "category": "仪表与控制",
+      "group": "液位仪表",
+      "type": "仪表",
+      "spec": "液位",
+      "name_en": "radar level transmitter",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "pH / 电导率分析仪": {
+      "name_zh": "pH / 电导率分析仪",
+      "aliases": [
+        "pH",
+        "电导率分析仪",
+        "pH analyzer",
+        "conductivity meter",
+        "conductivity analyzer",
+        "酸碱度计",
+        "电导率仪"
+      ],
+      "category": "仪表与控制",
+      "group": "分析仪表",
+      "type": "仪表",
+      "spec": "水质 / 过程分析",
+      "name_en": "pH",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "气体分析仪": {
+      "name_zh": "气体分析仪",
+      "aliases": [
+        "gas analyzer",
+        "gas analyser",
+        "process gas analyzer",
+        "在线气体分析仪"
+      ],
+      "category": "仪表与控制",
+      "group": "分析仪表",
+      "type": "仪表",
+      "spec": "气体组分",
+      "name_en": "gas analyzer",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "粒度分析仪": {
+      "name_zh": "粒度分析仪",
+      "aliases": [
+        "particle size analyzer",
+        "particle size analyser",
+        "laser diffraction analyzer",
+        "激光粒度仪"
+      ],
+      "category": "仪表与控制",
+      "group": "分析仪表",
+      "type": "仪表",
+      "spec": "粒度",
+      "name_en": "particle size analyzer",
+      "abbreviations": [],
+      "category_en": "Instrumentation & Control"
+    },
+    "PLC / DCS 控制柜": {
+      "name_zh": "PLC / DCS 控制柜",
+      "aliases": [
+        "PLC",
+        "DCS 控制柜",
+        "PLC cabinet",
+        "DCS cabinet",
+        "control panel",
+        "distributed control system",
+        "控制盘柜"
+      ],
+      "category": "仪表与控制",
+      "group": "控制系统",
+      "type": "控制柜",
+      "spec": "自动化",
+      "name_en": "PLC",
+      "abbreviations": [
+        "PLC"
+      ],
+      "category_en": "Instrumentation & Control"
+    },
+    "电机 / 变频器": {
+      "name_zh": "电机 / 变频器",
+      "aliases": [
+        "电机",
+        "变频器",
+        "electric motor",
+        "variable frequency drive",
+        "VFD",
+        "variable speed drive",
+        "变频调速器"
+      ],
+      "category": "仪表与控制",
+      "group": "驱动设备",
+      "type": "机器",
+      "spec": "驱动 / 调速",
+      "name_en": "electric motor",
+      "abbreviations": [
+        "VFD"
+      ],
+      "category_en": "Instrumentation & Control"
+    },
+    "钢结构厂房": {
+      "name_zh": "钢结构厂房",
+      "aliases": [
+        "steel structure building",
+        "industrial building",
+        "steel frame factory",
+        "钢结构车间"
+      ],
+      "category": "厂房与公用工程",
+      "group": "建筑结构",
+      "type": "建筑",
+      "spec": "生产区",
+      "name_en": "steel structure building",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "设备平台 / 钢梯": {
+      "name_zh": "设备平台 / 钢梯",
+      "aliases": [
+        "设备平台",
+        "钢梯",
+        "equipment platform",
+        "industrial access platform",
+        "steel stairs",
+        "检修平台"
+      ],
+      "category": "厂房与公用工程",
+      "group": "建筑结构",
+      "type": "建筑",
+      "spec": "检修通道",
+      "name_en": "equipment platform",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "管廊 / 管架": {
+      "name_zh": "管廊 / 管架",
+      "aliases": [
+        "管廊",
+        "管架",
+        "pipe rack",
+        "pipe bridge",
+        "管道支架"
+      ],
+      "category": "厂房与公用工程",
+      "group": "建筑结构",
+      "type": "建筑",
+      "spec": "公用管廊",
+      "name_en": "pipe rack",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "混凝土基础": {
+      "name_zh": "混凝土基础",
+      "aliases": [
+        "concrete foundation",
+        "equipment foundation",
+        "混凝土设备基础"
+      ],
+      "category": "厂房与公用工程",
+      "group": "建筑结构",
+      "type": "建筑",
+      "spec": "基础",
+      "name_en": "concrete foundation",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "控制室": {
+      "name_zh": "控制室",
+      "aliases": [
+        "control room",
+        "DCS control room",
+        "central control room"
+      ],
+      "category": "厂房与公用工程",
+      "group": "建筑结构",
+      "type": "建筑",
+      "spec": "中控",
+      "name_en": "control room",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "仓库 / 原料库": {
+      "name_zh": "仓库 / 原料库",
+      "aliases": [
+        "仓库",
+        "原料库",
+        "warehouse",
+        "raw material warehouse",
+        "storage warehouse"
+      ],
+      "category": "厂房与公用工程",
+      "group": "建筑结构",
+      "type": "建筑",
+      "spec": "仓储",
+      "name_en": "warehouse",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "装卸区 / 罐区围堰": {
+      "name_zh": "装卸区 / 罐区围堰",
+      "aliases": [
+        "装卸区",
+        "罐区围堰",
+        "loading area",
+        "tank farm bund",
+        "bund wall",
+        "装车区",
+        "围堤"
+      ],
+      "category": "厂房与公用工程",
+      "group": "建筑结构",
+      "type": "建筑",
+      "spec": "物流 / 围堰",
+      "name_en": "loading area",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "冷却塔": {
+      "name_zh": "冷却塔",
+      "aliases": [
+        "cooling tower",
+        "induced draft cooling tower",
+        "冷却水塔"
+      ],
+      "category": "厂房与公用工程",
+      "group": "公用工程",
+      "type": "塔",
+      "spec": "冷却水系统",
+      "name_en": "cooling tower",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "锅炉 / 蒸汽站": {
+      "name_zh": "锅炉 / 蒸汽站",
+      "aliases": [
+        "锅炉",
+        "蒸汽站",
+        "boiler",
+        "steam boiler",
+        "boiler house",
+        "steam plant",
+        "蒸汽锅炉"
+      ],
+      "category": "厂房与公用工程",
+      "group": "公用工程",
+      "type": "炉",
+      "spec": "蒸汽",
+      "name_en": "boiler",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "空压站": {
+      "name_zh": "空压站",
+      "aliases": [
+        "compressed air station",
+        "air compressor station",
+        "compressor house"
+      ],
+      "category": "厂房与公用工程",
+      "group": "公用工程",
+      "type": "建筑",
+      "spec": "仪表风 / 工厂风",
+      "name_en": "compressed air station",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "制氮 / 氮封站": {
+      "name_zh": "制氮 / 氮封站",
+      "aliases": [
+        "制氮",
+        "氮封站",
+        "nitrogen generation plant",
+        "nitrogen station",
+        "nitrogen blanketing system",
+        "制氮机"
+      ],
+      "category": "厂房与公用工程",
+      "group": "公用工程",
+      "type": "建筑",
+      "spec": "氮气",
+      "name_en": "nitrogen generation plant",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "污水处理站": {
+      "name_zh": "污水处理站",
+      "aliases": [
+        "wastewater treatment plant",
+        "effluent treatment plant",
+        "WWTP",
+        "污水处理厂"
+      ],
+      "category": "厂房与公用工程",
+      "group": "环保设施",
+      "type": "污水",
+      "spec": "环保",
+      "name_en": "wastewater treatment plant",
+      "abbreviations": [
+        "WWTP"
+      ],
+      "category_en": "Buildings & Utilities"
+    },
+    "火炬 / 尾气处理": {
+      "name_zh": "火炬 / 尾气处理",
+      "aliases": [
+        "火炬",
+        "尾气处理",
+        "flare stack",
+        "flare system",
+        "off gas treatment",
+        "尾气焚烧炉"
+      ],
+      "category": "厂房与公用工程",
+      "group": "环保设施",
+      "type": "塔",
+      "spec": "环保",
+      "name_en": "flare stack",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "消防水池 / 泵站": {
+      "name_zh": "消防水池 / 泵站",
+      "aliases": [
+        "消防水池",
+        "泵站",
+        "fire water tank",
+        "firewater pump station",
+        "fire pump house",
+        "消防泵房"
+      ],
+      "category": "厂房与公用工程",
+      "group": "安全设施",
+      "type": "罐",
+      "spec": "消防",
+      "name_en": "fire water tank",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "变电站 / 配电柜": {
+      "name_zh": "变电站 / 配电柜",
+      "aliases": [
+        "变电站",
+        "配电柜",
+        "substation",
+        "switchgear cabinet",
+        "electrical distribution panel",
+        "配电箱"
+      ],
+      "category": "厂房与公用工程",
+      "group": "公用工程",
+      "type": "控制柜",
+      "spec": "电力",
+      "name_en": "substation",
+      "abbreviations": [],
+      "category_en": "Buildings & Utilities"
+    },
+    "水（工艺水）": {
+      "name_zh": "水（工艺水）",
+      "aliases": [
+        "水",
+        "工艺水",
+        "water",
+        "process water",
+        "H2O"
+      ],
+      "category": "原料与矿物",
+      "group": "无机原料",
+      "type": "液体",
+      "spec": "H₂O",
+      "name_en": "water",
+      "abbreviations": [
+        "H2O"
+      ],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "海水 / 盐水": {
+      "name_zh": "海水 / 盐水",
+      "aliases": [
+        "海水",
+        "盐水",
+        "seawater",
+        "brine",
+        "salt water",
+        "NaCl solution",
+        "卤水"
+      ],
+      "category": "原料与矿物",
+      "group": "无机原料",
+      "type": "液体",
+      "spec": "NaCl 等",
+      "name_en": "seawater",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "石灰石": {
+      "name_zh": "石灰石",
+      "aliases": [
+        "limestone",
+        "calcium carbonate rock",
+        "CaCO3"
+      ],
+      "category": "原料与矿物",
+      "group": "矿物原料",
+      "type": "矿石",
+      "spec": "CaCO₃",
+      "name_en": "limestone",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "白云石": {
+      "name_zh": "白云石",
+      "aliases": [
+        "dolomite",
+        "CaMg(CO3)2"
+      ],
+      "category": "原料与矿物",
+      "group": "矿物原料",
+      "type": "矿石",
+      "spec": "CaMg(CO₃)₂",
+      "name_en": "dolomite",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "石英砂": {
+      "name_zh": "石英砂",
+      "aliases": [
+        "quartz sand",
+        "silica sand",
+        "SiO2 sand"
+      ],
+      "category": "原料与矿物",
+      "group": "矿物原料",
+      "type": "矿石",
+      "spec": "SiO₂",
+      "name_en": "quartz sand",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "黏土 / 高岭土": {
+      "name_zh": "黏土 / 高岭土",
+      "aliases": [
+        "黏土",
+        "高岭土",
+        "clay",
+        "kaolin",
+        "china clay",
+        "高岭土粉"
+      ],
+      "category": "原料与矿物",
+      "group": "矿物原料",
+      "type": "矿石",
+      "spec": "Al₂Si₂O₅(OH)₄",
+      "name_en": "clay",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "磷矿石": {
+      "name_zh": "磷矿石",
+      "aliases": [
+        "phosphate rock",
+        "phosphorite"
+      ],
+      "category": "原料与矿物",
+      "group": "矿物原料",
+      "type": "矿石",
+      "spec": "磷灰石族",
+      "name_en": "phosphate rock",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "萤石": {
+      "name_zh": "萤石",
+      "aliases": [
+        "fluorite",
+        "fluorspar",
+        "CaF2"
+      ],
+      "category": "原料与矿物",
+      "group": "矿物原料",
+      "type": "矿石",
+      "spec": "CaF₂",
+      "name_en": "fluorite",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "铁矿石": {
+      "name_zh": "铁矿石",
+      "aliases": [
+        "iron ore",
+        "hematite",
+        "magnetite"
+      ],
+      "category": "原料与矿物",
+      "group": "金属矿物",
+      "type": "矿石",
+      "spec": "Fe₂O₃ / Fe₃O₄",
+      "name_en": "iron ore",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "铜矿石": {
+      "name_zh": "铜矿石",
+      "aliases": [
+        "copper ore",
+        "chalcopyrite"
+      ],
+      "category": "原料与矿物",
+      "group": "金属矿物",
+      "type": "矿石",
+      "spec": "CuFeS₂ 等",
+      "name_en": "copper ore",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "铝土矿": {
+      "name_zh": "铝土矿",
+      "aliases": [
+        "bauxite"
+      ],
+      "category": "原料与矿物",
+      "group": "金属矿物",
+      "type": "矿石",
+      "spec": "铝氧化物/氢氧化物",
+      "name_en": "bauxite",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "锂辉石 / 盐湖卤水": {
+      "name_zh": "锂辉石 / 盐湖卤水",
+      "aliases": [
+        "锂辉石",
+        "盐湖卤水",
+        "spodumene",
+        "lithium brine",
+        "锂矿"
+      ],
+      "category": "原料与矿物",
+      "group": "金属矿物",
+      "type": "矿石",
+      "spec": "LiAlSi₂O₆ / Li⁺",
+      "name_en": "spodumene",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "锰矿 / 铬铁矿": {
+      "name_zh": "锰矿 / 铬铁矿",
+      "aliases": [
+        "锰矿",
+        "铬铁矿",
+        "manganese ore",
+        "chromite ore",
+        "ferrochrome ore"
+      ],
+      "category": "原料与矿物",
+      "group": "金属矿物",
+      "type": "矿石",
+      "spec": "MnO₂ / FeCr₂O₄",
+      "name_en": "manganese ore",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "硫铁矿": {
+      "name_zh": "硫铁矿",
+      "aliases": [
+        "pyrite",
+        "iron pyrite",
+        "FeS2"
+      ],
+      "category": "原料与矿物",
+      "group": "矿物原料",
+      "type": "矿石",
+      "spec": "FeS₂",
+      "name_en": "pyrite",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "煤 / 焦炭": {
+      "name_zh": "煤 / 焦炭",
+      "aliases": [
+        "煤",
+        "焦炭",
+        "coal",
+        "coke",
+        "metallurgical coke"
+      ],
+      "category": "原料与矿物",
+      "group": "碳质原料",
+      "type": "矿石",
+      "spec": "C",
+      "name_en": "coal",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "原油": {
+      "name_zh": "原油",
+      "aliases": [
+        "crude oil",
+        "petroleum"
+      ],
+      "category": "原料与矿物",
+      "group": "有机原料",
+      "type": "液体",
+      "spec": "烃类混合物",
+      "name_en": "crude oil",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "天然气": {
+      "name_zh": "天然气",
+      "aliases": [
+        "natural gas",
+        "methane",
+        "CH4"
+      ],
+      "category": "原料与矿物",
+      "group": "有机原料",
+      "type": "气体",
+      "spec": "CH₄ 为主",
+      "name_en": "natural gas",
+      "abbreviations": [
+        "CH4"
+      ],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "生物质 / 木屑": {
+      "name_zh": "生物质 / 木屑",
+      "aliases": [
+        "生物质",
+        "木屑",
+        "biomass",
+        "wood chips",
+        "sawdust"
+      ],
+      "category": "原料与矿物",
+      "group": "生物质原料",
+      "type": "矿石",
+      "spec": "纤维素/木质素",
+      "name_en": "biomass",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "硫磺": {
+      "name_zh": "硫磺",
+      "aliases": [
+        "sulfur",
+        "sulphur"
+      ],
+      "category": "原料与矿物",
+      "group": "非金属原料",
+      "type": "矿石",
+      "spec": "S₈",
+      "name_en": "sulfur",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "盐矿 / 岩盐": {
+      "name_zh": "盐矿 / 岩盐",
+      "aliases": [
+        "盐矿",
+        "岩盐",
+        "rock salt",
+        "halite"
+      ],
+      "category": "原料与矿物",
+      "group": "矿物原料",
+      "type": "矿石",
+      "spec": "NaCl",
+      "name_en": "rock salt",
+      "abbreviations": [],
+      "category_en": "Feedstocks & Minerals"
+    },
+    "硫酸": {
+      "name_zh": "硫酸",
+      "aliases": [
+        "sulfuric acid",
+        "sulphuric acid",
+        "H2SO4"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "液体",
+      "spec": "H₂SO₄",
+      "name_en": "sulfuric acid",
+      "abbreviations": [
+        "H2SO4"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "盐酸": {
+      "name_zh": "盐酸",
+      "aliases": [
+        "hydrochloric acid",
+        "muriatic acid",
+        "HCl"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "液体",
+      "spec": "HCl",
+      "name_en": "hydrochloric acid",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "硝酸": {
+      "name_zh": "硝酸",
+      "aliases": [
+        "nitric acid",
+        "HNO3"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "液体",
+      "spec": "HNO₃",
+      "name_en": "nitric acid",
+      "abbreviations": [
+        "HNO3"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "磷酸": {
+      "name_zh": "磷酸",
+      "aliases": [
+        "phosphoric acid",
+        "H3PO4"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "液体",
+      "spec": "H₃PO₄",
+      "name_en": "phosphoric acid",
+      "abbreviations": [
+        "H3PO4"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "氢氧化钠": {
+      "name_zh": "氢氧化钠",
+      "aliases": [
+        "sodium hydroxide",
+        "caustic soda",
+        "NaOH"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "固体",
+      "spec": "NaOH",
+      "name_en": "sodium hydroxide",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "氨水 / 液氨": {
+      "name_zh": "氨水 / 液氨",
+      "aliases": [
+        "氨水",
+        "液氨",
+        "ammonia solution",
+        "aqueous ammonia",
+        "liquid ammonia",
+        "NH3"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "液体",
+      "spec": "NH₃",
+      "name_en": "ammonia solution",
+      "abbreviations": [
+        "NH3"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "纯碱 / 小苏打": {
+      "name_zh": "纯碱 / 小苏打",
+      "aliases": [
+        "纯碱",
+        "小苏打",
+        "soda ash",
+        "sodium carbonate",
+        "baking soda",
+        "sodium bicarbonate",
+        "Na2CO3",
+        "NaHCO3"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "固体",
+      "spec": "Na₂CO₃ / NaHCO₃",
+      "name_en": "soda ash",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "氯化钠": {
+      "name_zh": "氯化钠",
+      "aliases": [
+        "sodium chloride",
+        "common salt",
+        "NaCl"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "固体",
+      "spec": "NaCl",
+      "name_en": "sodium chloride",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "氯化钙": {
+      "name_zh": "氯化钙",
+      "aliases": [
+        "calcium chloride",
+        "CaCl2"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "固体",
+      "spec": "CaCl₂",
+      "name_en": "calcium chloride",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "氧化钙 / 氢氧化钙": {
+      "name_zh": "氧化钙 / 氢氧化钙",
+      "aliases": [
+        "氧化钙",
+        "氢氧化钙",
+        "quicklime",
+        "calcium oxide",
+        "slaked lime",
+        "calcium hydroxide",
+        "CaO",
+        "Ca(OH)2"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "固体",
+      "spec": "CaO / Ca(OH)₂",
+      "name_en": "quicklime",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "氧化铝": {
+      "name_zh": "氧化铝",
+      "aliases": [
+        "alumina",
+        "aluminium oxide",
+        "aluminum oxide",
+        "Al2O3"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "固体",
+      "spec": "Al₂O₃",
+      "name_en": "alumina",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "二氧化硅 / 硅胶": {
+      "name_zh": "二氧化硅 / 硅胶",
+      "aliases": [
+        "二氧化硅",
+        "硅胶",
+        "silica",
+        "silicon dioxide",
+        "silica gel",
+        "SiO2"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "固体",
+      "spec": "SiO₂",
+      "name_en": "silica",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "过氧化氢": {
+      "name_zh": "过氧化氢",
+      "aliases": [
+        "hydrogen peroxide",
+        "H2O2"
+      ],
+      "category": "化学品与中间体",
+      "group": "无机化学品",
+      "type": "液体",
+      "spec": "H₂O₂",
+      "name_en": "hydrogen peroxide",
+      "abbreviations": [
+        "H2O2"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "乙醇": {
+      "name_zh": "乙醇",
+      "aliases": [
+        "ethanol",
+        "ethyl alcohol",
+        "C2H5OH"
+      ],
+      "category": "化学品与中间体",
+      "group": "有机化学品",
+      "type": "液体",
+      "spec": "C₂H₅OH",
+      "name_en": "ethanol",
+      "abbreviations": [
+        "C2H5OH"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "甲醇": {
+      "name_zh": "甲醇",
+      "aliases": [
+        "methanol",
+        "methyl alcohol",
+        "CH3OH"
+      ],
+      "category": "化学品与中间体",
+      "group": "有机化学品",
+      "type": "液体",
+      "spec": "CH₃OH",
+      "name_en": "methanol",
+      "abbreviations": [
+        "CH3OH"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "丙酮": {
+      "name_zh": "丙酮",
+      "aliases": [
+        "acetone",
+        "propanone"
+      ],
+      "category": "化学品与中间体",
+      "group": "有机化学品",
+      "type": "液体",
+      "spec": "C₃H₆O",
+      "name_en": "acetone",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "乙酸": {
+      "name_zh": "乙酸",
+      "aliases": [
+        "acetic acid",
+        "ethanoic acid",
+        "CH3COOH"
+      ],
+      "category": "化学品与中间体",
+      "group": "有机化学品",
+      "type": "液体",
+      "spec": "CH₃COOH",
+      "name_en": "acetic acid",
+      "abbreviations": [
+        "CH3COOH"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "乙酸乙酯": {
+      "name_zh": "乙酸乙酯",
+      "aliases": [
+        "ethyl acetate",
+        "EtOAc"
+      ],
+      "category": "化学品与中间体",
+      "group": "有机化学品",
+      "type": "液体",
+      "spec": "C₄H₈O₂",
+      "name_en": "ethyl acetate",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "甲苯 / 二甲苯": {
+      "name_zh": "甲苯 / 二甲苯",
+      "aliases": [
+        "甲苯",
+        "二甲苯",
+        "toluene",
+        "xylene",
+        "dimethylbenzene"
+      ],
+      "category": "化学品与中间体",
+      "group": "有机化学品",
+      "type": "液体",
+      "spec": "芳烃",
+      "name_en": "toluene",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "乙烯 / 丙烯": {
+      "name_zh": "乙烯 / 丙烯",
+      "aliases": [
+        "乙烯",
+        "丙烯",
+        "ethylene",
+        "ethene",
+        "propylene",
+        "propene"
+      ],
+      "category": "化学品与中间体",
+      "group": "有机化学品",
+      "type": "气体",
+      "spec": "C₂H₄ / C₃H₆",
+      "name_en": "ethylene",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "苯乙烯": {
+      "name_zh": "苯乙烯",
+      "aliases": [
+        "styrene",
+        "vinylbenzene"
+      ],
+      "category": "化学品与中间体",
+      "group": "有机化学品",
+      "type": "液体",
+      "spec": "C₈H₈",
+      "name_en": "styrene",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "聚乙烯 / 聚丙烯颗粒": {
+      "name_zh": "聚乙烯 / 聚丙烯颗粒",
+      "aliases": [
+        "聚乙烯",
+        "聚丙烯颗粒",
+        "polyethylene pellets",
+        "PE resin",
+        "polypropylene pellets",
+        "PP resin"
+      ],
+      "category": "化学品与中间体",
+      "group": "聚合物",
+      "type": "固体",
+      "spec": "PE / PP",
+      "name_en": "polyethylene pellets",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "尿素": {
+      "name_zh": "尿素",
+      "aliases": [
+        "urea",
+        "carbamide",
+        "CO(NH2)2"
+      ],
+      "category": "化学品与中间体",
+      "group": "化肥原料",
+      "type": "固体",
+      "spec": "CO(NH₂)₂",
+      "name_en": "urea",
+      "abbreviations": [
+        "CO(NH2)2"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "磷酸一铵 / 磷酸二铵": {
+      "name_zh": "磷酸一铵 / 磷酸二铵",
+      "aliases": [
+        "磷酸一铵",
+        "磷酸二铵",
+        "monoammonium phosphate",
+        "MAP fertilizer",
+        "diammonium phosphate",
+        "DAP fertilizer"
+      ],
+      "category": "化学品与中间体",
+      "group": "化肥原料",
+      "type": "固体",
+      "spec": "MAP / DAP",
+      "name_en": "monoammonium phosphate",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "硝酸铵": {
+      "name_zh": "硝酸铵",
+      "aliases": [
+        "ammonium nitrate",
+        "NH4NO3"
+      ],
+      "category": "化学品与中间体",
+      "group": "化肥原料",
+      "type": "固体",
+      "spec": "NH₄NO₃",
+      "name_en": "ammonium nitrate",
+      "abbreviations": [
+        "NH4NO3"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "硫酸铵": {
+      "name_zh": "硫酸铵",
+      "aliases": [
+        "ammonium sulfate",
+        "ammonium sulphate"
+      ],
+      "category": "化学品与中间体",
+      "group": "化肥原料",
+      "type": "固体",
+      "spec": "(NH₄)₂SO₄",
+      "name_en": "ammonium sulfate",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "碳酸锂": {
+      "name_zh": "碳酸锂",
+      "aliases": [
+        "lithium carbonate",
+        "Li2CO3"
+      ],
+      "category": "化学品与中间体",
+      "group": "电池材料",
+      "type": "固体",
+      "spec": "Li₂CO₃",
+      "name_en": "lithium carbonate",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "磷酸铁 / 磷酸铁锂": {
+      "name_zh": "磷酸铁 / 磷酸铁锂",
+      "aliases": [
+        "磷酸铁",
+        "磷酸铁锂",
+        "iron phosphate",
+        "lithium iron phosphate",
+        "LFP",
+        "FePO4"
+      ],
+      "category": "化学品与中间体",
+      "group": "电池材料",
+      "type": "固体",
+      "spec": "FePO₄ / LiFePO₄",
+      "name_en": "iron phosphate",
+      "abbreviations": [
+        "LFP"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "镍钴锰盐": {
+      "name_zh": "镍钴锰盐",
+      "aliases": [
+        "NMC precursor",
+        "nickel cobalt manganese",
+        "NCM"
+      ],
+      "category": "化学品与中间体",
+      "group": "电池材料",
+      "type": "固体",
+      "spec": "Ni/Co/Mn salts",
+      "name_en": "NMC precursor",
+      "abbreviations": [
+        "NCM"
+      ],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "硅料 / 多晶硅": {
+      "name_zh": "硅料 / 多晶硅",
+      "aliases": [
+        "硅料",
+        "多晶硅",
+        "polysilicon",
+        "polycrystalline silicon"
+      ],
+      "category": "化学品与中间体",
+      "group": "电子材料",
+      "type": "固体",
+      "spec": "Si",
+      "name_en": "polysilicon",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "催化剂 / 分子筛": {
+      "name_zh": "催化剂 / 分子筛",
+      "aliases": [
+        "催化剂",
+        "分子筛",
+        "catalyst",
+        "zeolite molecular sieve",
+        "molecular sieve"
+      ],
+      "category": "化学品与中间体",
+      "group": "功能材料",
+      "type": "固体",
+      "spec": "Zeolite / catalyst",
+      "name_en": "catalyst",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "活性炭": {
+      "name_zh": "活性炭",
+      "aliases": [
+        "activated carbon",
+        "activated charcoal"
+      ],
+      "category": "化学品与中间体",
+      "group": "功能材料",
+      "type": "固体",
+      "spec": "C",
+      "name_en": "activated carbon",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "离子交换树脂": {
+      "name_zh": "离子交换树脂",
+      "aliases": [
+        "ion exchange resin",
+        "cation exchange resin",
+        "anion exchange resin"
+      ],
+      "category": "化学品与中间体",
+      "group": "功能材料",
+      "type": "固体",
+      "spec": "树脂珠",
+      "name_en": "ion exchange resin",
+      "abbreviations": [],
+      "category_en": "Chemicals & Intermediates"
+    },
+    "球形储罐 / 球罐": {
+      "name_zh": "球形储罐 / 球罐",
+      "aliases": [
+        "球形储罐",
+        "球罐",
+        "spherical storage tank",
+        "LPG sphere",
+        "spherical pressure vessel",
+        "球形罐"
+      ],
+      "category": "仓储设施",
+      "group": "仓储设施",
+      "type": "球罐",
+      "spec": "球形壳体 · 支柱 / 裙座",
+      "name_en": "spherical storage tank",
+      "abbreviations": [],
+      "category_en": "Storage Facilities"
+    },
+    "卧式圆筒储罐": {
+      "name_zh": "卧式圆筒储罐",
+      "aliases": [
+        "horizontal cylindrical tank",
+        "horizontal storage tank",
+        "horizontal vessel",
+        "卧式储槽"
+      ],
+      "category": "仓储设施",
+      "group": "仓储设施",
+      "type": "卧式罐",
+      "spec": "圆筒壳体 · 封头 · 鞍座",
+      "name_en": "horizontal cylindrical tank",
+      "abbreviations": [],
+      "category_en": "Storage Facilities"
+    },
+    "立式圆筒储罐": {
+      "name_zh": "立式圆筒储罐",
+      "aliases": [
+        "vertical cylindrical tank",
+        "vertical storage tank",
+        "API tank",
+        "立式储槽"
+      ],
+      "category": "仓储设施",
+      "group": "仓储设施",
+      "type": "立式罐",
+      "spec": "立式圆筒 · 罐底",
+      "name_en": "vertical cylindrical tank",
+      "abbreviations": [],
+      "category_en": "Storage Facilities"
+    },
+    "立式料仓 / 锥底仓": {
+      "name_zh": "立式料仓 / 锥底仓",
+      "aliases": [
+        "立式料仓",
+        "锥底仓",
+        "vertical hopper",
+        "conical bottom bin",
+        "cone bottom silo",
+        "锥底料仓"
+      ],
+      "category": "仓储设施",
+      "group": "仓储设施",
+      "type": "料仓",
+      "spec": "圆筒仓体 · 锥斗",
+      "name_en": "vertical hopper",
+      "abbreviations": [],
+      "category_en": "Storage Facilities"
+    },
+    "大型筒仓 / Silo": {
+      "name_zh": "大型筒仓 / Silo",
+      "aliases": [
+        "大型筒仓",
+        "Silo",
+        "large silo",
+        "grain silo",
+        "cement silo",
+        "bulk storage silo",
+        "筒仓"
+      ],
+      "category": "仓储设施",
+      "group": "仓储设施",
+      "type": "筒仓",
+      "spec": "钢板 / 混凝土筒仓",
+      "name_en": "Silo",
+      "abbreviations": [],
+      "category_en": "Storage Facilities"
+    },
+    "露天料堆 / Stockpile": {
+      "name_zh": "露天料堆 / Stockpile",
+      "aliases": [
+        "露天料堆",
+        "Stockpile",
+        "open stockpile",
+        "bulk stockpile",
+        "ore stockpile",
+        "露天堆料"
+      ],
+      "category": "仓储设施",
+      "group": "仓储设施",
+      "type": "料堆",
+      "spec": "自然安息角 · 地面堆场",
+      "name_en": "Stockpile",
+      "abbreviations": [],
+      "category_en": "Storage Facilities"
+    },
+    "矩形堆场料仓 / Storage Bay": {
+      "name_zh": "矩形堆场料仓 / Storage Bay",
+      "aliases": [
+        "矩形堆场料仓",
+        "Storage Bay",
+        "storage bay",
+        "bulk storage bay",
+        "rectangular storage bin",
+        "堆场料仓"
+      ],
+      "category": "仓储设施",
+      "group": "仓储设施",
+      "type": "堆场",
+      "spec": "挡墙 · 分格料位",
+      "name_en": "Storage Bay",
+      "abbreviations": [],
+      "category_en": "Storage Facilities"
+    },
+    "地下料斗 / Receiving Pit": {
+      "name_zh": "地下料斗 / Receiving Pit",
+      "aliases": [
+        "地下料斗",
+        "Receiving Pit",
+        "receiving hopper",
+        "underground hopper",
+        "receiving pit",
+        "地下受料斗"
+      ],
+      "category": "仓储设施",
+      "group": "仓储设施",
+      "type": "料斗",
+      "spec": "地坑 · 格栅 · 下料口",
+      "name_en": "Receiving Pit",
+      "abbreviations": [],
+      "category_en": "Storage Facilities"
+    }
+  }
+}
